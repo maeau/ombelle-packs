@@ -1,4 +1,57 @@
 {
-  "obsidian": { "author": "Ombelle", "description": "Palette de commandes, notes, recherche, graphe et lecture/édition.", "updated": "2026-12-21" },
-  "gimp": { "author": "Ombelle", "description": "Les outils de base (pinceau, gomme, sélection, texte) et l'export.", "updated": "2026-12-21" }
+  "obsidian": {
+    "author": "Ombelle",
+    "description": "Palette de commandes, notes, recherche, graphe et lecture/édition.",
+    "updated": "2026-12-21"
+  },
+  "gimp": {
+    "author": "Ombelle",
+    "description": "Les outils de base (pinceau, gomme, sélection, texte) et l'export.",
+    "updated": "2026-12-21"
+  },
+  "zen": {
+    "author": "Ombelle",
+    "description": "Onglets, lien de la page, recherche, fenêtre privée et téléchargements.",
+    "updated": "2026-12-21"
+  },
+  "claude": {
+    "author": "Ombelle",
+    "description": "Nouvelle conversation, recherche, barre latérale et copie de la dernière réponse.",
+    "updated": "2026-12-21"
+  },
+  "chatgpt": {
+    "author": "Ombelle",
+    "description": "Nouvelle conversation, recherche, barre latérale et copie de la dernière réponse.",
+    "updated": "2026-12-21"
+  },
+  "davinci-resolve": {
+    "author": "Ombelle",
+    "description": "Outils de montage, coupe, points d'entrée et de sortie, magnétisme.",
+    "updated": "2026-12-21"
+  },
+  "canva": {
+    "author": "Ombelle",
+    "description": "Formes, texte, dupliquer et grouper (application Canva pour Windows).",
+    "updated": "2026-12-21"
+  },
+  "unity": {
+    "author": "Ombelle",
+    "description": "Outils de la scène, cadrer, dupliquer et lancer le jeu.",
+    "updated": "2026-12-21"
+  },
+  "lightroom": {
+    "author": "Ombelle",
+    "description": "Modules, recadrage, tri des photos (retenir, rejeter) et export.",
+    "updated": "2026-12-21"
+  },
+  "indesign": {
+    "author": "Ombelle",
+    "description": "Outils de base, importer, aperçu, vectoriser et exporter.",
+    "updated": "2026-12-21"
+  },
+  "audacity": {
+    "author": "Ombelle",
+    "description": "Lecture, enregistrement, découpe, silence, repères et export.",
+    "updated": "2026-12-21"
+  }
 }

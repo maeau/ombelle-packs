@@ -1,0 +1,56 @@
+{
+  "name": "DaVinci Resolve",
+  "processes": [
+    "Resolve"
+  ],
+  "items": [
+    {
+      "label": "Sélection",
+      "icon": "E8B0",
+      "action": "keys",
+      "value": "A"
+    },
+    {
+      "label": "Lame",
+      "icon": "E8C6",
+      "action": "keys",
+      "value": "B"
+    },
+    {
+      "label": "Couper ici",
+      "icon": "E8C6",
+      "action": "keys",
+      "value": "Ctrl+B"
+    },
+    {
+      "label": "Point d'entrée",
+      "icon": "E7B5",
+      "action": "keys",
+      "value": "I"
+    },
+    {
+      "label": "Point de sortie",
+      "icon": "E7B5",
+      "action": "keys",
+      "value": "O"
+    },
+    {
+      "label": "Lecture / pause",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "Magnétisme",
+      "icon": "E71C",
+      "action": "keys",
+      "value": "N"
+    },
+    {
+      "label": "Annuler",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Z"
+    }
+  ]
+}

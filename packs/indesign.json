@@ -1,0 +1,56 @@
+{
+  "name": "InDesign",
+  "processes": [
+    "InDesign"
+  ],
+  "items": [
+    {
+      "label": "Sélection",
+      "icon": "E8B0",
+      "action": "keys",
+      "value": "V"
+    },
+    {
+      "label": "Texte",
+      "icon": "E8D2",
+      "action": "keys",
+      "value": "T"
+    },
+    {
+      "label": "Importer",
+      "icon": "E8B5",
+      "action": "keys",
+      "value": "Ctrl+D"
+    },
+    {
+      "label": "Aperçu",
+      "icon": "E890",
+      "action": "keys",
+      "value": "W"
+    },
+    {
+      "label": "Vectoriser le texte",
+      "icon": "E70F",
+      "action": "keys",
+      "value": "Ctrl+Shift+O"
+    },
+    {
+      "label": "Exporter",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+E"
+    },
+    {
+      "label": "Grouper",
+      "icon": "E71D",
+      "action": "keys",
+      "value": "Ctrl+G"
+    },
+    {
+      "label": "Annuler",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Z"
+    }
+  ]
+}

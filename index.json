@@ -2,6 +2,71 @@
   "version": 1,
   "packs": [
     {
+      "id": "audacity",
+      "name": "Audacity",
+      "author": "Ombelle",
+      "description": "Lecture, enregistrement, découpe, silence, repères et export.",
+      "processes": [
+        "Audacity"
+      ],
+      "file": "packs/audacity.json",
+      "sha256": "18b7d3c809dac31ebfe52f29398e8c3c4a8bc80b137b826c4c7d7d1653f6a039",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "author": "Ombelle",
+      "description": "Formes, texte, dupliquer et grouper (application Canva pour Windows).",
+      "processes": [
+        "Canva"
+      ],
+      "file": "packs/canva.json",
+      "sha256": "4a0be928fce447d5605c5c49a7830fcc4db151d33060c63378fc0fad3d1926df",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "author": "Ombelle",
+      "description": "Nouvelle conversation, recherche, barre latérale et copie de la dernière réponse.",
+      "processes": [
+        "ChatGPT"
+      ],
+      "file": "packs/chatgpt.json",
+      "sha256": "b1783f9e1a54120b8f9598cee89f325ae9fdcec50f6b37e78a5821a94a5cf597",
+      "cells": 6,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "author": "Ombelle",
+      "description": "Nouvelle conversation, recherche, barre latérale et copie de la dernière réponse.",
+      "processes": [
+        "claude"
+      ],
+      "file": "packs/claude.json",
+      "sha256": "95aa463886ce82c41fbc27c4553c7ffda18883054ad6db3f9ad9e74a6b3ca10e",
+      "cells": 6,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "davinci-resolve",
+      "name": "DaVinci Resolve",
+      "author": "Ombelle",
+      "description": "Outils de montage, coupe, points d'entrée et de sortie, magnétisme.",
+      "processes": [
+        "Resolve"
+      ],
+      "file": "packs/davinci-resolve.json",
+      "sha256": "d5081ccb391c0107c8f576c1bdbed46008a64547044ce5fb16cfc9753e6fa750",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
       "id": "gimp",
       "name": "GIMP",
       "author": "Ombelle",
@@ -17,6 +82,32 @@
       "updated": "2026-12-21"
     },
     {
+      "id": "indesign",
+      "name": "InDesign",
+      "author": "Ombelle",
+      "description": "Outils de base, importer, aperçu, vectoriser et exporter.",
+      "processes": [
+        "InDesign"
+      ],
+      "file": "packs/indesign.json",
+      "sha256": "48fc644abce49c594fe6ceb82583e371287e1bb50e102a88fbcd7c5c4e412370",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "lightroom",
+      "name": "Lightroom Classic",
+      "author": "Ombelle",
+      "description": "Modules, recadrage, tri des photos (retenir, rejeter) et export.",
+      "processes": [
+        "Lightroom"
+      ],
+      "file": "packs/lightroom.json",
+      "sha256": "67fb450d6dbe67b1d2d91f92046caec35bfd90e10f4adda948520aded3b50a08",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
       "id": "obsidian",
       "name": "Obsidian",
       "author": "Ombelle",
@@ -26,6 +117,32 @@
       ],
       "file": "packs/obsidian.json",
       "sha256": "cb7133ff0146a1deab4a7a15bbb093ff14de7a7ca57f37b4f4cd95b8e3a90b8c",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "author": "Ombelle",
+      "description": "Outils de la scène, cadrer, dupliquer et lancer le jeu.",
+      "processes": [
+        "Unity"
+      ],
+      "file": "packs/unity.json",
+      "sha256": "debda908a4052afcc252c999bb9f254f14911c23e44e92f1c550d458d0987e0c",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "zen",
+      "name": "Zen Browser",
+      "author": "Ombelle",
+      "description": "Onglets, lien de la page, recherche, fenêtre privée et téléchargements.",
+      "processes": [
+        "zen"
+      ],
+      "file": "packs/zen.json",
+      "sha256": "a61b6e704688990f000096528666b8916c1c623d265e4fdb9a31da10521c32c4",
       "cells": 8,
       "updated": "2026-12-21"
     }

@@ -1,0 +1,56 @@
+{
+  "name": "Lightroom Classic",
+  "processes": [
+    "Lightroom"
+  ],
+  "items": [
+    {
+      "label": "Grille",
+      "icon": "F0E2",
+      "action": "keys",
+      "value": "G"
+    },
+    {
+      "label": "Loupe",
+      "icon": "E71E",
+      "action": "keys",
+      "value": "E"
+    },
+    {
+      "label": "Développement",
+      "icon": "E790",
+      "action": "keys",
+      "value": "D"
+    },
+    {
+      "label": "Recadrer",
+      "icon": "E7A8",
+      "action": "keys",
+      "value": "R"
+    },
+    {
+      "label": "Retenir",
+      "icon": "E73E",
+      "action": "keys",
+      "value": "P"
+    },
+    {
+      "label": "Rejeter",
+      "icon": "E711",
+      "action": "keys",
+      "value": "X"
+    },
+    {
+      "label": "Avant / après",
+      "icon": "E8AB",
+      "action": "keys",
+      "value": "Y"
+    },
+    {
+      "label": "Exporter",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+Shift+E"
+    }
+  ]
+}

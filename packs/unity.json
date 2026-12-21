@@ -1,0 +1,56 @@
+{
+  "name": "Unity",
+  "processes": [
+    "Unity"
+  ],
+  "items": [
+    {
+      "label": "Déplacer",
+      "icon": "E7C2",
+      "action": "keys",
+      "value": "W"
+    },
+    {
+      "label": "Pivoter",
+      "icon": "E7AD",
+      "action": "keys",
+      "value": "E"
+    },
+    {
+      "label": "Redimensionner",
+      "icon": "E740",
+      "action": "keys",
+      "value": "R"
+    },
+    {
+      "label": "Cadrer",
+      "icon": "E8A3",
+      "action": "keys",
+      "value": "F"
+    },
+    {
+      "label": "Dupliquer",
+      "icon": "E8C8",
+      "action": "keys",
+      "value": "Ctrl+D"
+    },
+    {
+      "label": "Lancer le jeu",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Ctrl+P"
+    },
+    {
+      "label": "Enregistrer",
+      "icon": "E74E",
+      "action": "keys",
+      "value": "Ctrl+S"
+    },
+    {
+      "label": "Annuler",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Z"
+    }
+  ]
+}

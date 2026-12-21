@@ -1,0 +1,56 @@
+{
+  "name": "Zen Browser",
+  "processes": [
+    "zen"
+  ],
+  "items": [
+    {
+      "label": "Nouvel onglet",
+      "icon": "E710",
+      "action": "keys",
+      "value": "Ctrl+T"
+    },
+    {
+      "label": "Rouvrir l'onglet",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Shift+T"
+    },
+    {
+      "label": "Fermer l'onglet",
+      "icon": "E711",
+      "action": "keys",
+      "value": "Ctrl+W"
+    },
+    {
+      "label": "Copier le lien",
+      "icon": "E71B",
+      "action": "keys",
+      "value": "Ctrl+Shift+C"
+    },
+    {
+      "label": "Chercher dans la page",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+F"
+    },
+    {
+      "label": "Fenêtre privée",
+      "icon": "E727",
+      "action": "keys",
+      "value": "Ctrl+Shift+P"
+    },
+    {
+      "label": "Historique",
+      "icon": "E81C",
+      "action": "keys",
+      "value": "Ctrl+H"
+    },
+    {
+      "label": "Téléchargements",
+      "icon": "E896",
+      "action": "keys",
+      "value": "Ctrl+Shift+Y"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Canva",
+  "processes": [
+    "Canva"
+  ],
+  "items": [
+    {
+      "label": "Texte",
+      "icon": "E8D2",
+      "action": "keys",
+      "value": "T"
+    },
+    {
+      "label": "Rectangle",
+      "icon": "E739",
+      "action": "keys",
+      "value": "R"
+    },
+    {
+      "label": "Cercle",
+      "icon": "EA3A",
+      "action": "keys",
+      "value": "C"
+    },
+    {
+      "label": "Ligne",
+      "icon": "E738",
+      "action": "keys",
+      "value": "L"
+    },
+    {
+      "label": "Dupliquer",
+      "icon": "E8C8",
+      "action": "keys",
+      "value": "Ctrl+D"
+    },
+    {
+      "label": "Grouper",
+      "icon": "E71D",
+      "action": "keys",
+      "value": "Ctrl+G"
+    },
+    {
+      "label": "Dégrouper",
+      "icon": "E71D",
+      "action": "keys",
+      "value": "Ctrl+Shift+G"
+    },
+    {
+      "label": "Annuler",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Z"
+    }
+  ]
+}

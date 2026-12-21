@@ -1,0 +1,56 @@
+{
+  "name": "Audacity",
+  "processes": [
+    "Audacity"
+  ],
+  "items": [
+    {
+      "label": "Lecture / pause",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "Enregistrer",
+      "icon": "E7C8",
+      "action": "keys",
+      "value": "R"
+    },
+    {
+      "label": "Couper",
+      "icon": "E8C6",
+      "action": "keys",
+      "value": "Ctrl+X"
+    },
+    {
+      "label": "Silence",
+      "icon": "E74F",
+      "action": "keys",
+      "value": "Ctrl+L"
+    },
+    {
+      "label": "Ajouter un repère",
+      "icon": "E8EC",
+      "action": "keys",
+      "value": "Ctrl+B"
+    },
+    {
+      "label": "Zoom avant",
+      "icon": "E8A3",
+      "action": "keys",
+      "value": "Ctrl+1"
+    },
+    {
+      "label": "Exporter le son",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+Shift+E"
+    },
+    {
+      "label": "Annuler",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Z"
+    }
+  ]
+}
