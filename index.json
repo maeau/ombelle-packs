@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "author": "Ombelle",
+      "description": "Les outils de base (pinceau, gomme, sélection, texte) et l'export.",
+      "processes": [
+        "gimp-2.10",
+        "gimp-3.0",
+        "gimp"
+      ],
+      "file": "packs/gimp.json",
+      "sha256": "2207b6cad98285eb59f6c3f652f5eb3e0810a798c0538f17ffcb71ba8388a4da",
+      "cells": 8,
+      "updated": "2026-12-21"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "author": "Ombelle",
+      "description": "Palette de commandes, notes, recherche, graphe et lecture/édition.",
+      "processes": [
+        "Obsidian"
+      ],
+      "file": "packs/obsidian.json",
+      "sha256": "cb7133ff0146a1deab4a7a15bbb093ff14de7a7ca57f37b4f4cd95b8e3a90b8c",
+      "cells": 8,
+      "updated": "2026-12-21"
+    }
+  ]
+}
