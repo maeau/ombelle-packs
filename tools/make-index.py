@@ -12,14 +12,18 @@ for f in sorted((root / "packs").glob("*.json")):
     assert SAFE.match(pid), f"nom de fichier invalide : {f.name}"
     data = f.read_bytes()
     pack = json.loads(data.decode("utf-8"))
+    def count_steps(steps):
+        # Lancer un programme, un script ou appeler un lien : jamais dans la galerie.
+        return sum((s.get("type", "").lower() in ("run", "script", "web")) + count_steps(s.get("steps")) for s in steps or [])
+
     def count_runs(items):
         n = 0
         for i in items or []:
             n += i.get("action", "").lower() == "run"
-            n += sum(1 for s in i.get("steps") or [] if s.get("type", "").lower() == "run")
+            n += count_steps(i.get("steps"))
             n += count_runs(i.get("items")) + count_runs(i.get("ring"))
         return n
-    assert count_runs(pack.get("items")) == 0, f"{f.name} lance des programmes : refusé dans la galerie"
+    assert count_runs(pack.get("items")) == 0, f"{f.name} lance des programmes, des scripts ou des liens : refusé dans la galerie"
     m = meta.get(pid, {})
     packs.append({
         "id": pid,
