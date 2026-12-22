@@ -4,8 +4,8 @@ Packs d'apps partagés par la communauté pour [Ombelle](https://github.com/maea
 
 ## Proposer un pack
 1. Dans Ombelle, ouvre ton pack (Packs d'apps) et clique sur **Exporter…**.
-2. Envoie le fichier `.json` sur le serveur Discord d'Ombelle (salon des packs), avec une phrase de description.
-3. Il est relu avant d'être ajouté ici.
+2. Remplis le formulaire [Proposer un pack](https://github.com/maeau/ombelle-packs/issues/new?template=proposer-un-pack.yml) (compte GitHub gratuit) et glisses-y le fichier.
+3. Un robot vérifie le pack. S'il respecte les règles, il est publié tout de suite dans la galerie ; sinon il t'explique pourquoi. 3 packs par personne et par jour au maximum. Ombelle peut retirer un pack à tout moment.
 
 ## Règles
 - Seulement des raccourcis, textes et actions intégrées : **aucun pack qui lance un programme** n'est accepté.

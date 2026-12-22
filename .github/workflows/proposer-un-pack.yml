@@ -1,0 +1,46 @@
+name: Publier un pack proposé
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: galerie
+  cancel-in-progress: false
+jobs:
+  publier:
+    if: contains(github.event.issue.labels.*.name, 'pack') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Vérifier et ajouter le pack
+        env:
+          # Le texte du ticket passe par une variable : il n'est jamais lu comme une commande.
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: python -I tools/submit.py
+      - name: Publier
+        run: |
+          if python -I -c "import json,sys; sys.exit(0 if json.load(open('result.json'))['ok'] else 1)"; then
+            python -I tools/make-index.py
+            git config user.name "ombelle-galerie[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add packs index.json
+            git commit -m "Pack de la communauté (#${{ github.event.issue.number }})"
+            git push
+          fi
+      - name: Répondre
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const r = JSON.parse(fs.readFileSync('result.json', 'utf8'));
+            const issue = { owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number };
+            await github.rest.issues.createComment({ ...issue, body: (r.ok ? '✅ ' : '❌ ') + r.message });
+            if (r.ok) await github.rest.issues.update({ ...issue, state: 'closed', state_reason: 'completed' });
+            else await github.rest.issues.addLabels({ ...issue, labels: ['refusé'] });
