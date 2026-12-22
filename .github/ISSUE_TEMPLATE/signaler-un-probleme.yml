@@ -1,0 +1,22 @@
+name: Signaler un problème
+description: Quelque chose ne marche pas dans Ombelle. / Something doesn't work in Ombelle.
+title: "Problème : "
+labels: ["probleme"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce message est public : n'y mets ni mot de passe, ni information personnelle.
+        This message is public: don't include passwords or personal information.
+  - type: textarea
+    id: description
+    attributes:
+      label: Ce qui s'est passé / What happened
+      description: Ce que tu faisais, ce que tu attendais, et ce qui est arrivé.
+    validations:
+      required: true
+  - type: textarea
+    id: infos
+    attributes:
+      label: Infos techniques / Technical details
+      description: Remplies par Ombelle. Relis-les, et retire ce que tu veux.
