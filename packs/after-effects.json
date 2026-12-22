@@ -1,0 +1,44 @@
+{
+  "name": "After Effects",
+  "processes": [
+    "afterfx"
+  ],
+  "items": [
+    {
+      "label": "Nouvelle compo",
+      "icon": "E710",
+      "action": "keys",
+      "value": "Ctrl+N"
+    },
+    {
+      "label": "Précomposer",
+      "icon": "E71D",
+      "action": "keys",
+      "value": "Ctrl+Shift+C"
+    },
+    {
+      "label": "Scinder calque",
+      "icon": "E8C6",
+      "action": "keys",
+      "value": "Ctrl+Shift+D"
+    },
+    {
+      "label": "Solide",
+      "icon": "E91F",
+      "action": "keys",
+      "value": "Ctrl+Y"
+    },
+    {
+      "label": "Aperçu",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "File de rendu",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+M"
+    }
+  ]
+}

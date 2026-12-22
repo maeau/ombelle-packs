@@ -1,0 +1,44 @@
+{
+  "name": "Terminal",
+  "processes": [
+    "windowsterminal"
+  ],
+  "items": [
+    {
+      "label": "Nouvel onglet",
+      "icon": "E710",
+      "action": "keys",
+      "value": "Ctrl+Shift+T"
+    },
+    {
+      "label": "Diviser",
+      "icon": "E8A9",
+      "action": "keys",
+      "value": "Alt+Shift+D"
+    },
+    {
+      "label": "Fermer le volet",
+      "icon": "E711",
+      "action": "keys",
+      "value": "Ctrl+Shift+W"
+    },
+    {
+      "label": "Rechercher",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+Shift+F"
+    },
+    {
+      "label": "Commandes",
+      "icon": "E756",
+      "action": "keys",
+      "value": "Ctrl+Shift+P"
+    },
+    {
+      "label": "Plein écran",
+      "icon": "E740",
+      "action": "keys",
+      "value": "F11"
+    }
+  ]
+}

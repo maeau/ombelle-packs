@@ -1,0 +1,56 @@
+{
+  "name": "Blender",
+  "processes": [
+    "blender"
+  ],
+  "items": [
+    {
+      "label": "Ajouter",
+      "icon": "E710",
+      "action": "keys",
+      "value": "Shift+A"
+    },
+    {
+      "label": "Rechercher",
+      "icon": "E721",
+      "action": "keys",
+      "value": "F3"
+    },
+    {
+      "label": "Mode édition",
+      "icon": "E70F",
+      "action": "keys",
+      "value": "Tab"
+    },
+    {
+      "label": "Dupliquer",
+      "icon": "E8C8",
+      "action": "keys",
+      "value": "Shift+D"
+    },
+    {
+      "label": "Vue caméra",
+      "icon": "E722",
+      "action": "keys",
+      "value": "NumPad0"
+    },
+    {
+      "label": "Rendu",
+      "icon": "E768",
+      "action": "keys",
+      "value": "F12"
+    },
+    {
+      "label": "Agrandir zone",
+      "icon": "E740",
+      "action": "keys",
+      "value": "Ctrl+Space"
+    },
+    {
+      "label": "Enregistrer",
+      "icon": "E74E",
+      "action": "keys",
+      "value": "Ctrl+S"
+    }
+  ]
+}

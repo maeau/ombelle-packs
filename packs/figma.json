@@ -1,0 +1,56 @@
+{
+  "name": "Figma",
+  "processes": [
+    "figma"
+  ],
+  "items": [
+    {
+      "label": "Grouper",
+      "icon": "E71D",
+      "action": "keys",
+      "value": "Ctrl+G"
+    },
+    {
+      "label": "Frame",
+      "icon": "E7AD",
+      "action": "keys",
+      "value": "Ctrl+Alt+G"
+    },
+    {
+      "label": "Composant",
+      "icon": "ECAA",
+      "action": "keys",
+      "value": "Ctrl+Alt+K"
+    },
+    {
+      "label": "Auto layout",
+      "icon": "E8A9",
+      "action": "keys",
+      "value": "Shift+A"
+    },
+    {
+      "label": "Dupliquer",
+      "icon": "E8C8",
+      "action": "keys",
+      "value": "Ctrl+D"
+    },
+    {
+      "label": "Masque",
+      "icon": "E7B3",
+      "action": "keys",
+      "value": "Ctrl+Alt+M"
+    },
+    {
+      "label": "Exporter",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+Shift+E"
+    },
+    {
+      "label": "Actions",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+P"
+    }
+  ]
+}

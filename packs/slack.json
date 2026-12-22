@@ -1,0 +1,50 @@
+{
+  "name": "Slack",
+  "processes": [
+    "slack"
+  ],
+  "items": [
+    {
+      "label": "Aller à…",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+K"
+    },
+    {
+      "label": "Non lus",
+      "icon": "E715",
+      "action": "keys",
+      "value": "Ctrl+Shift+A"
+    },
+    {
+      "label": "Fils",
+      "icon": "E8BD",
+      "action": "keys",
+      "value": "Ctrl+Shift+T"
+    },
+    {
+      "label": "Nouveau message",
+      "icon": "E70F",
+      "action": "keys",
+      "value": "Ctrl+N"
+    },
+    {
+      "label": "Statut",
+      "icon": "E77B",
+      "action": "keys",
+      "value": "Ctrl+Shift+Y"
+    },
+    {
+      "label": "Huddle",
+      "icon": "E720",
+      "action": "keys",
+      "value": "Ctrl+Shift+Space"
+    },
+    {
+      "label": "Tout lu",
+      "icon": "E8FB",
+      "action": "keys",
+      "value": "Shift+Escape"
+    }
+  ]
+}

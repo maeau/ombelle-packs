@@ -1,0 +1,58 @@
+{
+  "name": "VS Code",
+  "processes": [
+    "code",
+    "cursor",
+    "windsurf"
+  ],
+  "items": [
+    {
+      "label": "Commandes",
+      "icon": "E756",
+      "action": "keys",
+      "value": "Ctrl+Shift+P"
+    },
+    {
+      "label": "Ouvrir fichier",
+      "icon": "E8E5",
+      "action": "keys",
+      "value": "Ctrl+P"
+    },
+    {
+      "label": "Rechercher tout",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+Shift+F"
+    },
+    {
+      "label": "Formater",
+      "icon": "E8D2",
+      "action": "keys",
+      "value": "Shift+Alt+F"
+    },
+    {
+      "label": "Définition",
+      "icon": "E8AD",
+      "action": "keys",
+      "value": "F12"
+    },
+    {
+      "label": "Renommer",
+      "icon": "E8AC",
+      "action": "keys",
+      "value": "F2"
+    },
+    {
+      "label": "Barre latérale",
+      "icon": "E700",
+      "action": "keys",
+      "value": "Ctrl+B"
+    },
+    {
+      "label": "Tout enregistrer",
+      "icon": "E74E",
+      "action": "keys",
+      "value": "Ctrl+K, S"
+    }
+  ]
+}

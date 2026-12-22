@@ -1,0 +1,50 @@
+{
+  "name": "VLC",
+  "processes": [
+    "vlc"
+  ],
+  "items": [
+    {
+      "label": "Lecture/Pause",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "Plein écran",
+      "icon": "E740",
+      "action": "keys",
+      "value": "F"
+    },
+    {
+      "label": "Avancer",
+      "icon": "EB9D",
+      "action": "keys",
+      "value": "Alt+Right"
+    },
+    {
+      "label": "Sous-titres",
+      "icon": "E7F0",
+      "action": "keys",
+      "value": "V"
+    },
+    {
+      "label": "Reculer",
+      "icon": "EB9E",
+      "action": "keys",
+      "value": "Alt+Left"
+    },
+    {
+      "label": "Piste audio",
+      "icon": "E8D6",
+      "action": "keys",
+      "value": "B"
+    },
+    {
+      "label": "Capture",
+      "icon": "E722",
+      "action": "keys",
+      "value": "Shift+S"
+    }
+  ]
+}

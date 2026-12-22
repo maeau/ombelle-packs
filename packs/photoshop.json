@@ -1,0 +1,56 @@
+{
+  "name": "Photoshop",
+  "processes": [
+    "photoshop"
+  ],
+  "items": [
+    {
+      "label": "Nouveau calque",
+      "icon": "E710",
+      "action": "keys",
+      "value": "Ctrl+Shift+N"
+    },
+    {
+      "label": "Dupliquer",
+      "icon": "E8C8",
+      "action": "keys",
+      "value": "Ctrl+J"
+    },
+    {
+      "label": "Transformer",
+      "icon": "E7AD",
+      "action": "keys",
+      "value": "Ctrl+T"
+    },
+    {
+      "label": "Désélectionner",
+      "icon": "E8E6",
+      "action": "keys",
+      "value": "Ctrl+D"
+    },
+    {
+      "label": "Inverser sél.",
+      "icon": "E8AB",
+      "action": "keys",
+      "value": "Ctrl+Shift+I"
+    },
+    {
+      "label": "Fusionner",
+      "icon": "E71D",
+      "action": "keys",
+      "value": "Ctrl+E"
+    },
+    {
+      "label": "Taille image",
+      "icon": "E740",
+      "action": "keys",
+      "value": "Ctrl+Alt+I"
+    },
+    {
+      "label": "Exporter",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+Alt+Shift+W"
+    }
+  ]
+}

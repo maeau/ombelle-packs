@@ -1,0 +1,50 @@
+{
+  "name": "Premiere Pro",
+  "processes": [
+    "adobe premiere pro"
+  ],
+  "items": [
+    {
+      "label": "Couper",
+      "icon": "E8C6",
+      "action": "keys",
+      "value": "Ctrl+K"
+    },
+    {
+      "label": "Supprimer + combler",
+      "icon": "E74D",
+      "action": "keys",
+      "value": "Shift+Delete"
+    },
+    {
+      "label": "Lecture",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "Repère",
+      "icon": "E7C1",
+      "action": "keys",
+      "value": "M"
+    },
+    {
+      "label": "Image source",
+      "icon": "E8B9",
+      "action": "keys",
+      "value": "F"
+    },
+    {
+      "label": "Exporter",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+M"
+    },
+    {
+      "label": "Annuler",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Z"
+    }
+  ]
+}

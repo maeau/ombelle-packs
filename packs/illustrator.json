@@ -1,0 +1,56 @@
+{
+  "name": "Illustrator",
+  "processes": [
+    "illustrator"
+  ],
+  "items": [
+    {
+      "label": "Grouper",
+      "icon": "E71D",
+      "action": "keys",
+      "value": "Ctrl+G"
+    },
+    {
+      "label": "Dégrouper",
+      "icon": "E8E6",
+      "action": "keys",
+      "value": "Ctrl+Shift+G"
+    },
+    {
+      "label": "Vectoriser texte",
+      "icon": "E8D2",
+      "action": "keys",
+      "value": "Ctrl+Shift+O"
+    },
+    {
+      "label": "Masque",
+      "icon": "E7B3",
+      "action": "keys",
+      "value": "Ctrl+7"
+    },
+    {
+      "label": "Règles",
+      "icon": "ECC6",
+      "action": "keys",
+      "value": "Ctrl+R"
+    },
+    {
+      "label": "Premier plan",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Shift+Up"
+    },
+    {
+      "label": "Arrière-plan",
+      "icon": "E7A6",
+      "action": "keys",
+      "value": "Ctrl+Shift+Down"
+    },
+    {
+      "label": "Exporter",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+Alt+E"
+    }
+  ]
+}

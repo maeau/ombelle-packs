@@ -1,0 +1,50 @@
+{
+  "name": "Notion",
+  "processes": [
+    "notion"
+  ],
+  "items": [
+    {
+      "label": "Rechercher",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+P"
+    },
+    {
+      "label": "Nouvelle page",
+      "icon": "E710",
+      "action": "keys",
+      "value": "Ctrl+N"
+    },
+    {
+      "label": "Commentaire",
+      "icon": "E90A",
+      "action": "keys",
+      "value": "Ctrl+Shift+M"
+    },
+    {
+      "label": "Lien",
+      "icon": "E71B",
+      "action": "keys",
+      "value": "Ctrl+K"
+    },
+    {
+      "label": "Code",
+      "icon": "E943",
+      "action": "keys",
+      "value": "Ctrl+E"
+    },
+    {
+      "label": "Dupliquer",
+      "icon": "E8C8",
+      "action": "keys",
+      "value": "Ctrl+D"
+    },
+    {
+      "label": "Mode sombre",
+      "icon": "E708",
+      "action": "keys",
+      "value": "Ctrl+Shift+L"
+    }
+  ]
+}
