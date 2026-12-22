@@ -50,6 +50,7 @@ for f in sorted((root / "packs").glob("*.json")):
         "id": pid,
         "name": pack.get("name", pid),
         "author": m.get("author", ""),
+        **({"authorId": m["authorId"]} if "authorId" in m else {}),
         "description": m.get("description", ""),
         "processes": pack.get("processes", []),
         "file": f"packs/{f.name}",
