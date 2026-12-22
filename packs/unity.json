@@ -3,6 +3,7 @@
   "processes": [
     "Unity"
   ],
+  "color": "#C4CAD4",
   "items": [
     {
       "label": "Déplacer",

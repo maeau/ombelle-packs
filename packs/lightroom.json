@@ -3,6 +3,7 @@
   "processes": [
     "Lightroom"
   ],
+  "color": "#31A8FF",
   "items": [
     {
       "label": "Grille",

@@ -3,6 +3,7 @@
   "processes": [
     "notion"
   ],
+  "color": "#D9D9D9",
   "items": [
     {
       "label": "Rechercher",

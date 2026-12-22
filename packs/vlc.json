@@ -3,6 +3,7 @@
   "processes": [
     "vlc"
   ],
+  "color": "#FF8800",
   "items": [
     {
       "label": "Lecture/Pause",

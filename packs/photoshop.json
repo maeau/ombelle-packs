@@ -3,6 +3,7 @@
   "processes": [
     "photoshop"
   ],
+  "color": "#31A8FF",
   "items": [
     {
       "label": "Nouveau calque",

@@ -1,4 +1,4 @@
-name: Publier un pack proposé
+name: Publier, mettre à jour ou supprimer un pack
 on:
   issues:
     types: [opened, edited]
@@ -23,6 +23,7 @@ jobs:
           # Le texte du ticket passe par une variable : il n'est jamais lu comme une commande.
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_USER_ID: ${{ github.event.issue.user.id }}
         run: python -I tools/submit.py
       - name: Publier
         run: |
@@ -30,9 +31,9 @@ jobs:
             python -I tools/make-index.py
             git config user.name "ombelle-galerie[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add packs index.json
-            git commit -m "Pack de la communauté (#${{ github.event.issue.number }})"
-            git push
+            git add -A packs index.json
+            # Rien à publier si le pack envoyé est identique à celui en ligne.
+            git diff --cached --quiet || { git commit -m "Pack de la communauté (#${{ github.event.issue.number }})" && git push; }
           fi
       - name: Répondre
         uses: actions/github-script@v7

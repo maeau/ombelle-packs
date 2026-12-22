@@ -1,5 +1,6 @@
-"""Robot de la galerie : lit une proposition (ticket GitHub), vérifie le pack et le publie.
-Entrées (variables d'environnement, jamais interprétées par le shell) : ISSUE_BODY, ISSUE_USER, ISSUE_NUMBER.
+"""Robot de la galerie : lit une demande (ticket GitHub) et publie, met à jour ou supprime un pack.
+Seul le compte GitHub qui a publié un pack peut le mettre à jour ou le supprimer.
+Entrées (variables d'environnement, jamais interprétées par le shell) : ISSUE_BODY, ISSUE_USER, ISSUE_USER_ID.
 Écrit result.json : {"ok": bool, "message": "..."} pour le commentaire du ticket."""
 import datetime, json, os, pathlib, re, sys, unicodedata, urllib.request
 
@@ -34,6 +35,41 @@ user = os.environ.get("ISSUE_USER", "")
 if not re.fullmatch(r"[A-Za-z0-9\-]{1,39}", user):
     done(False, "Compte GitHub invalide.")
 
+user_id = os.environ.get("ISSUE_USER_ID", "")
+meta_path = root / "packs" / "meta.json"
+meta = json.loads(meta_path.read_text(encoding="utf-8"))
+today = datetime.date.today().isoformat()
+
+
+def save_meta():
+    meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def is_mine(pid):
+    """Le numéro de compte ne change jamais ; le nom, lui, peut être repris par quelqu'un d'autre."""
+    m = meta.get(pid, {})
+    if not m.get("community"):
+        return False
+    if "authorId" in m:
+        return str(m["authorId"]) == user_id
+    return m.get("author", "").lower() == user.lower()
+
+
+# Formulaires « mettre à jour » et « supprimer » : ils nomment un pack déjà publié.
+target = section(body, "Identifiant du pack")
+if target:
+    if not re.fullmatch(r"[a-z0-9][a-z0-9\-]{0,60}", target) or not (root / "packs" / f"{target}.json").exists():
+        done(False, "Ce pack n'existe pas dans la galerie. Ouvre ce formulaire depuis Ombelle (Galerie, bouton crayon du pack) pour que l'identifiant soit le bon.")
+    if not is_mine(target):
+        done(False, "Seul le compte GitHub qui a publié ce pack peut le modifier ou le supprimer.")
+    if section(body, "Confirmation"):
+        if not re.search(r"^- \[[xX]\]", section(body, "Confirmation"), re.M):
+            done(False, "La case de confirmation n'est pas cochée : le pack reste dans la galerie.")
+        (root / "packs" / f"{target}.json").unlink()
+        del meta[target]
+        save_meta()
+        done(True, "Ton pack est retiré de la galerie. Il disparaîtra d'Ombelle d'ici quelques minutes ; les personnes qui l'ont déjà installé le gardent.")
+
 description = " ".join(section(body, "Description").split())[:200]
 raw = section(body, "Pack")
 m = ATTACH.search(raw)
@@ -54,18 +90,21 @@ try:
 except Exception:
     done(False, "Le contenu n'est pas un pack Ombelle (JSON illisible). Utilise le bouton « Exporter… » du pack dans Ombelle.")
 
+color = section(body, "Couleur").upper()
+if color and isinstance(pack, dict):
+    if not re.fullmatch(r"#?[0-9A-F]{6}", color):
+        done(False, "La couleur doit être écrite comme #F5792A.")
+    pack["color"] = "#" + color.lstrip("#")
+
 why = check(clean(pack))
 if why:
     done(False, f"Pack refusé par la vérification de sécurité : {why}. Les packs de la galerie ne peuvent contenir que des raccourcis, des textes courts, des actions intégrées et des sous-dossiers.")
 
-meta_path = root / "packs" / "meta.json"
-meta = json.loads(meta_path.read_text(encoding="utf-8"))
-today = datetime.date.today().isoformat()
-pid = f"{slug(pack['name']) or 'pack'}-{slug(user)}"[:60].strip("-")
+pid = target or f"{slug(pack['name']) or 'pack'}-{slug(user)}"[:60].strip("-")
 exists = (root / "packs" / f"{pid}.json").exists()
-if exists and not meta.get(pid, {}).get("community"):
+if exists and not is_mine(pid):
     done(False, "Ce nom de pack est réservé. Change le nom du pack et propose-le à nouveau.")
-mine_today = sum(1 for k, v in meta.items() if v.get("community") and v.get("author") == user and v.get("updated") == today and k != pid)
+mine_today = sum(1 for k, v in meta.items() if v.get("community") and v.get("author", "").lower() == user.lower() and v.get("updated") == today and k != pid)
 if mine_today >= PER_DAY:
     done(False, f"Tu as déjà publié {PER_DAY} packs aujourd'hui. Réessaie demain.")
 
@@ -74,6 +113,7 @@ for k in ("mergeWithDefault", "color"):
     if k in pack:
         clean[k] = pack[k]
 (root / "packs" / f"{pid}.json").write_text(json.dumps(clean, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-meta[pid] = {"author": user, "description": description, "updated": today, "community": True}
-meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+description = description or meta.get(pid, {}).get("description", "")
+meta[pid] = {"author": user, **({"authorId": int(user_id)} if user_id.isdigit() else {}), "description": description, "updated": today, "community": True}
+save_meta()
 done(True, f"Merci ! Ton pack « {pack['name']} » {'est mis à jour' if exists else 'est publié'} dans la galerie. Il apparaîtra dans Ombelle d'ici quelques minutes.")

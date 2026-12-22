@@ -1,14 +1,57 @@
 {
   "name": "Obsidian",
-  "processes": ["Obsidian"],
+  "processes": [
+    "Obsidian"
+  ],
+  "color": "#8B5CF6",
   "items": [
-    { "label": "Commandes",      "icon": "E721", "action": "keys", "value": "Ctrl+P" },
-    { "label": "Ouvrir une note", "icon": "E8E5", "action": "keys", "value": "Ctrl+O" },
-    { "label": "Nouvelle note",  "icon": "E710", "action": "keys", "value": "Ctrl+N" },
-    { "label": "Chercher partout", "icon": "E721", "action": "keys", "value": "Ctrl+Shift+F" },
-    { "label": "Lecture / édition", "icon": "E70F", "action": "keys", "value": "Ctrl+E" },
-    { "label": "Graphe",         "icon": "E8A9", "action": "keys", "value": "Ctrl+G" },
-    { "label": "Nouvel onglet",  "icon": "E8A0", "action": "keys", "value": "Ctrl+T" },
-    { "label": "Paramètres",     "icon": "E713", "action": "keys", "value": "Ctrl+OemComma" }
+    {
+      "label": "Commandes",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+P"
+    },
+    {
+      "label": "Ouvrir une note",
+      "icon": "E8E5",
+      "action": "keys",
+      "value": "Ctrl+O"
+    },
+    {
+      "label": "Nouvelle note",
+      "icon": "E710",
+      "action": "keys",
+      "value": "Ctrl+N"
+    },
+    {
+      "label": "Chercher partout",
+      "icon": "E721",
+      "action": "keys",
+      "value": "Ctrl+Shift+F"
+    },
+    {
+      "label": "Lecture / édition",
+      "icon": "E70F",
+      "action": "keys",
+      "value": "Ctrl+E"
+    },
+    {
+      "label": "Graphe",
+      "icon": "E8A9",
+      "action": "keys",
+      "value": "Ctrl+G"
+    },
+    {
+      "label": "Nouvel onglet",
+      "icon": "E8A0",
+      "action": "keys",
+      "value": "Ctrl+T"
+    },
+    {
+      "label": "Paramètres",
+      "icon": "E713",
+      "action": "keys",
+      "value": "Ctrl+OemComma"
+    }
   ]
 }

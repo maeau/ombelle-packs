@@ -3,6 +3,7 @@
   "processes": [
     "afterfx"
   ],
+  "color": "#CF96FD",
   "items": [
     {
       "label": "Nouvelle compo",
