@@ -22,25 +22,6 @@
       }
     },
     {
-      "id": "apple-music-maeau",
-      "name": "Apple Music",
-      "author": "maeau",
-      "description": "Pack pour les raccourcis apple music",
-      "processes": [
-        "AppleMusic"
-      ],
-      "file": "packs/apple-music-maeau.json",
-      "sha256": "364cdea4eca71e5eea370f64ef6046f8bc48c49adb30b717f233503dc674dabe",
-      "cells": 3,
-      "updated": "2026-12-22",
-      "official": false,
-      "color": "#FA243C",
-      "icon": {
-        "color": "#FA243C",
-        "letters": "AM"
-      }
-    },
-    {
       "id": "audacity",
       "name": "Audacity",
       "author": "Ombelle",
