@@ -1,0 +1,27 @@
+{
+  "name": "Apple Music",
+  "processes": [
+    "AppleMusic"
+  ],
+  "items": [
+    {
+      "label": "Previous",
+      "icon": "E892",
+      "action": "keys",
+      "value": "Ctrl+Left"
+    },
+    {
+      "label": "Play/Pause",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "Next",
+      "icon": "E893",
+      "action": "keys",
+      "value": "Ctrl+Left"
+    }
+  ],
+  "mergeWithDefault": false
+}
