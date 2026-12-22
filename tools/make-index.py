@@ -5,6 +5,19 @@ root = pathlib.Path(__file__).resolve().parent.parent
 meta = json.loads((root / "packs" / "meta.json").read_text(encoding="utf-8"))
 SAFE = re.compile(r"^[a-z0-9][a-z0-9\-]{0,60}$")
 packs = []
+HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
+PATH = re.compile(r"^[MmLlHhVvCcSsQqTtAaZz0-9eE\s.,\-]+$")
+
+def check_icon(icon, name):
+    """Icône du pack : couleur + tracé SVG 24×24 (Simple Icons, CC0) ou 1 à 3 initiales."""
+    assert HEX.match(icon.get("color", "")), f"{name} : couleur d'icône invalide"
+    assert "ink" not in icon or HEX.match(icon["ink"]), f"{name} : couleur d'encre invalide"
+    if "path" in icon:
+        assert len(icon["path"]) <= 8000 and PATH.match(icon["path"]), f"{name} : tracé d'icône invalide"
+    else:
+        assert 1 <= len(icon.get("letters", "")) <= 3, f"{name} : initiales invalides"
+    return icon
+
 for f in sorted((root / "packs").glob("*.json")):
     if f.name == "meta.json":
         continue
@@ -35,6 +48,8 @@ for f in sorted((root / "packs").glob("*.json")):
         "sha256": hashlib.sha256(data).hexdigest(),
         "cells": len(pack.get("items", [])),
         "updated": m.get("updated", datetime.date.today().isoformat()),
+        "official": m.get("author", "") == "Ombelle",
+        **({"icon": check_icon(m["icon"], f.name)} if "icon" in m else {}),
     })
 (root / "index.json").write_text(json.dumps({"version": 1, "packs": packs}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"{len(packs)} packs dans index.json")

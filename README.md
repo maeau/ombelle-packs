@@ -22,3 +22,6 @@ Packs d'apps partagés par la communauté pour [Ombelle](https://github.com/maea
 
 # Ombelle pack gallery
 Community app packs for Ombelle. Export a pack from Ombelle and share it on the Ombelle Discord; packs are reviewed before being added. Packs that launch programs are never accepted.
+
+## Icônes
+Chaque pack peut avoir une icône dans `packs/meta.json` (`icon`) : une couleur et soit un tracé SVG 24×24 (seulement des tracés du projet [Simple Icons](https://simpleicons.org), sous licence CC0), soit 1 à 3 initiales. Les marques restent à leurs propriétaires. Dans Ombelle, si le logiciel est installé sur le PC, c'est sa vraie icône qui s'affiche.
