@@ -3,6 +3,7 @@
   "processes": [
     "blender"
   ],
+  "color": "#F5792A",
   "items": [
     {
       "label": "Ajouter",

@@ -3,6 +3,7 @@
   "processes": [
     "zen"
   ],
+  "color": "#F76F53",
   "items": [
     {
       "label": "Nouvel onglet",

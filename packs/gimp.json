@@ -1,14 +1,59 @@
 {
   "name": "GIMP",
-  "processes": ["gimp-2.10", "gimp-3.0", "gimp"],
+  "processes": [
+    "gimp-2.10",
+    "gimp-3.0",
+    "gimp"
+  ],
+  "color": "#B8A06A",
   "items": [
-    { "label": "Pinceau",        "icon": "E70F", "action": "keys", "value": "P" },
-    { "label": "Gomme",          "icon": "E75C", "action": "keys", "value": "Shift+E" },
-    { "label": "Rectangle",      "icon": "E8B3", "action": "keys", "value": "R" },
-    { "label": "Déplacer",       "icon": "E7C2", "action": "keys", "value": "M" },
-    { "label": "Texte",          "icon": "E8D2", "action": "keys", "value": "T" },
-    { "label": "Mise à l'échelle", "icon": "E740", "action": "keys", "value": "Shift+S" },
-    { "label": "Désélectionner", "icon": "E8E6", "action": "keys", "value": "Ctrl+Shift+A" },
-    { "label": "Exporter sous",  "icon": "EDE1", "action": "keys", "value": "Ctrl+Shift+E" }
+    {
+      "label": "Pinceau",
+      "icon": "E70F",
+      "action": "keys",
+      "value": "P"
+    },
+    {
+      "label": "Gomme",
+      "icon": "E75C",
+      "action": "keys",
+      "value": "Shift+E"
+    },
+    {
+      "label": "Rectangle",
+      "icon": "E8B3",
+      "action": "keys",
+      "value": "R"
+    },
+    {
+      "label": "Déplacer",
+      "icon": "E7C2",
+      "action": "keys",
+      "value": "M"
+    },
+    {
+      "label": "Texte",
+      "icon": "E8D2",
+      "action": "keys",
+      "value": "T"
+    },
+    {
+      "label": "Mise à l'échelle",
+      "icon": "E740",
+      "action": "keys",
+      "value": "Shift+S"
+    },
+    {
+      "label": "Désélectionner",
+      "icon": "E8E6",
+      "action": "keys",
+      "value": "Ctrl+Shift+A"
+    },
+    {
+      "label": "Exporter sous",
+      "icon": "EDE1",
+      "action": "keys",
+      "value": "Ctrl+Shift+E"
+    }
   ]
 }

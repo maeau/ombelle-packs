@@ -3,6 +3,7 @@
   "processes": [
     "Resolve"
   ],
+  "color": "#FF6B5B",
   "items": [
     {
       "label": "Sélection",

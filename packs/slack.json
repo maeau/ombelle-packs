@@ -3,6 +3,7 @@
   "processes": [
     "slack"
   ],
+  "color": "#E01E5A",
   "items": [
     {
       "label": "Aller à…",

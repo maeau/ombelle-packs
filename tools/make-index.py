@@ -20,6 +20,21 @@ def check_icon(icon, name):
         assert 1 <= len(icon.get("letters", "")) <= 3, f"{name} : initiales invalides"
     return icon
 
+def initials(name):
+    """« Apple Music » → « AM », « Notion » → « N »."""
+    words = re.findall(r"[^\W_]+", name)
+    return "".join(w[0] for w in words[:2]).upper()
+
+def icon_for(m, pack, name):
+    """Icône de meta.json, sinon une pastille à la couleur du pack avec ses initiales."""
+    if "icon" in m:
+        return check_icon(m["icon"], name)
+    if "color" not in pack or not initials(pack["name"]):
+        return None
+    r, g, b = (int(pack["color"][i:i + 2], 16) for i in (1, 3, 5))
+    light = 0.2126 * r + 0.7152 * g + 0.0722 * b > 150
+    return {"color": pack["color"], "letters": initials(pack["name"]), **({"ink": "#1A1A1A"} if light else {})}
+
 for f in sorted((root / "packs").glob("*.json")):
     if f.name == "meta.json":
         continue
@@ -30,6 +45,7 @@ for f in sorted((root / "packs").glob("*.json")):
     why = check(pack)
     assert why is None, f"{f.name} refusé : {why}"
     m = meta.get(pid, {})
+    icon = icon_for(m, pack, f.name)
     packs.append({
         "id": pid,
         "name": pack.get("name", pid),
@@ -41,7 +57,8 @@ for f in sorted((root / "packs").glob("*.json")):
         "cells": len(pack.get("items", [])),
         "updated": m.get("updated", datetime.date.today().isoformat()),
         "official": not m.get("community", False),
-        **({"icon": check_icon(m["icon"], f.name)} if "icon" in m else {}),
+        **({"color": pack["color"]} if "color" in pack else {}),
+        **({"icon": icon} if icon else {}),
     })
 (root / "index.json").write_text(json.dumps({"version": 1, "packs": packs}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"{len(packs)} packs dans index.json")

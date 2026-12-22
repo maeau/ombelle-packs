@@ -3,6 +3,7 @@
   "processes": [
     "windowsterminal"
   ],
+  "color": "#9AA4B5",
   "items": [
     {
       "label": "Nouvel onglet",

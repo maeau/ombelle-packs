@@ -3,6 +3,7 @@
   "processes": [
     "Audacity"
   ],
+  "color": "#4C6FFF",
   "items": [
     {
       "label": "Lecture / pause",

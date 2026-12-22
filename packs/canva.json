@@ -3,6 +3,7 @@
   "processes": [
     "Canva"
   ],
+  "color": "#00C4CC",
   "items": [
     {
       "label": "Texte",
