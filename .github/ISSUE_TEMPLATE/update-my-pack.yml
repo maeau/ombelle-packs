@@ -1,0 +1,37 @@
+name: Update my pack
+description: Replace a pack you published with your new version.
+title: "Update a pack"
+labels: ["pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open this form from Ombelle (Gallery, pencil button on your pack): the ID is filled in and your version is already copied. Only the GitHub account that published the pack can update it.
+  - type: input
+    id: pack-id
+    attributes:
+      label: Pack ID
+      description: Filled in by Ombelle, don't change it.
+    validations:
+      required: true
+  - type: textarea
+    id: pack
+    attributes:
+      label: Pack
+      description: Paste your version here (Ctrl+V), or drop the .json file exported from Ombelle.
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: Optional. Leave empty to keep the current one.
+    validations:
+      required: false
+  - type: input
+    id: color
+    attributes:
+      label: Color
+      description: "Optional, like #F5792A. Leave empty to use the one saved in the pack."
+    validations:
+      required: false

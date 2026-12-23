@@ -1,0 +1,31 @@
+name: Share a pack
+description: Share your Ombelle pack in the gallery. It's checked automatically, then published.
+title: "Pack: "
+labels: ["pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In Ombelle, open your pack (App packs) and click **Export…**. Drop the `.json` file below, or paste its content.
+        A pack can only contain shortcuts, short texts, built-in actions and subfolders: no programs, links, scripts, images or macros.
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: One sentence about what the pack does.
+    validations:
+      required: true
+  - type: input
+    id: color
+    attributes:
+      label: Color
+      description: "Optional. The wheel color for this app, like #F5792A. Leave empty to use the one saved in the pack."
+    validations:
+      required: false
+  - type: textarea
+    id: pack
+    attributes:
+      label: Pack
+      description: The .json file exported from Ombelle (drop it here), or its content.
+    validations:
+      required: true

@@ -1,7 +1,8 @@
 {
   "obsidian": {
     "author": "Ombelle",
-    "description": "Palette de commandes, notes, recherche, graphe et lecture/édition.",
+    "description": "Command palette, notes, search, graph and reading/editing.",
+    "descriptionFr": "Palette de commandes, notes, recherche, graphe et lecture/édition.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#7C3AED",
@@ -10,7 +11,8 @@
   },
   "gimp": {
     "author": "Ombelle",
-    "description": "Les outils de base (pinceau, gomme, sélection, texte) et l'export.",
+    "description": "The basic tools (brush, eraser, selection, text) and export.",
+    "descriptionFr": "Les outils de base (pinceau, gomme, sélection, texte) et l'export.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#5C5543",
@@ -19,7 +21,8 @@
   },
   "zen": {
     "author": "Ombelle",
-    "description": "Onglets, lien de la page, recherche, fenêtre privée et téléchargements.",
+    "description": "Tabs, page link, search, private window and downloads.",
+    "descriptionFr": "Onglets, lien de la page, recherche, fenêtre privée et téléchargements.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#F76F53",
@@ -28,7 +31,8 @@
   },
   "davinci-resolve": {
     "author": "Ombelle",
-    "description": "Outils de montage, coupe, points d'entrée et de sortie, magnétisme.",
+    "description": "Editing tools, cutting, in and out points, snapping.",
+    "descriptionFr": "Outils de montage, coupe, points d'entrée et de sortie, magnétisme.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#233A51",
@@ -37,7 +41,8 @@
   },
   "canva": {
     "author": "Ombelle",
-    "description": "Formes, texte, dupliquer et grouper (application Canva pour Windows).",
+    "description": "Shapes, text, duplicate and group (Canva app for Windows).",
+    "descriptionFr": "Formes, texte, dupliquer et grouper (application Canva pour Windows).",
     "updated": "2026-12-22",
     "icon": {
       "color": "#00C4CC",
@@ -46,7 +51,8 @@
   },
   "unity": {
     "author": "Ombelle",
-    "description": "Outils de la scène, cadrer, dupliquer et lancer le jeu.",
+    "description": "Scene tools, frame, duplicate and play the game.",
+    "descriptionFr": "Outils de la scène, cadrer, dupliquer et lancer le jeu.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#222C37",
@@ -55,7 +61,8 @@
   },
   "lightroom": {
     "author": "Ombelle",
-    "description": "Modules, recadrage, tri des photos (retenir, rejeter) et export.",
+    "description": "Modules, cropping, photo sorting (pick, reject) and export.",
+    "descriptionFr": "Modules, recadrage, tri des photos (retenir, rejeter) et export.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#001E36",
@@ -65,7 +72,8 @@
   },
   "indesign": {
     "author": "Ombelle",
-    "description": "Outils de base, importer, aperçu, vectoriser et exporter.",
+    "description": "Basic tools, place, preview, outline and export.",
+    "descriptionFr": "Outils de base, importer, aperçu, vectoriser et exporter.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#49021F",
@@ -75,7 +83,8 @@
   },
   "audacity": {
     "author": "Ombelle",
-    "description": "Lecture, enregistrement, découpe, silence, repères et export.",
+    "description": "Playback, recording, cutting, silence, markers and export.",
+    "descriptionFr": "Lecture, enregistrement, découpe, silence, repères et export.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#0000CC",
@@ -84,7 +93,8 @@
   },
   "photoshop": {
     "author": "Ombelle",
-    "description": "Calques, transformer, sélection, taille de l'image et export.",
+    "description": "Layers, transform, selection, image size and export.",
+    "descriptionFr": "Calques, transformer, sélection, taille de l'image et export.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#001E36",
@@ -94,7 +104,8 @@
   },
   "illustrator": {
     "author": "Ombelle",
-    "description": "Grouper, vectoriser le texte, masque, ordre des objets et export.",
+    "description": "Group, outline text, mask, object order and export.",
+    "descriptionFr": "Grouper, vectoriser le texte, masque, ordre des objets et export.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#330000",
@@ -104,7 +115,8 @@
   },
   "premiere-pro": {
     "author": "Ombelle",
-    "description": "Couper, supprimer en comblant, lecture, repères et export.",
+    "description": "Cut, ripple delete, playback, markers and export.",
+    "descriptionFr": "Couper, supprimer en comblant, lecture, repères et export.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#00005B",
@@ -114,7 +126,8 @@
   },
   "after-effects": {
     "author": "Ombelle",
-    "description": "Nouvelle composition, précomposer, scinder, aperçu et rendu.",
+    "description": "New composition, precompose, split, preview and render.",
+    "descriptionFr": "Nouvelle composition, précomposer, scinder, aperçu et rendu.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#00005B",
@@ -124,7 +137,8 @@
   },
   "figma": {
     "author": "Ombelle",
-    "description": "Grouper, frame, composant, auto layout, masque et export.",
+    "description": "Group, frame, component, auto layout, mask and export.",
+    "descriptionFr": "Grouper, frame, composant, auto layout, masque et export.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#F24E1E",
@@ -133,7 +147,8 @@
   },
   "blender": {
     "author": "Ombelle",
-    "description": "Ajouter, rechercher, mode édition, vue caméra et rendu.",
+    "description": "Add, search, edit mode, camera view and render.",
+    "descriptionFr": "Ajouter, rechercher, mode édition, vue caméra et rendu.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#E87D0D",
@@ -142,7 +157,8 @@
   },
   "slack": {
     "author": "Ombelle",
-    "description": "Aller à, non lus, fils, nouveau message, statut et huddle.",
+    "description": "Jump to, unreads, threads, new message, status and huddle.",
+    "descriptionFr": "Aller à, non lus, fils, nouveau message, statut et huddle.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#4A154B",
@@ -151,7 +167,8 @@
   },
   "notion": {
     "author": "Ombelle",
-    "description": "Recherche, nouvelle page, commentaire, lien et code.",
+    "description": "Search, new page, comment, link and code.",
+    "descriptionFr": "Recherche, nouvelle page, commentaire, lien et code.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#000000",
@@ -160,7 +177,8 @@
   },
   "terminal": {
     "author": "Ombelle",
-    "description": "Onglets, diviser, fermer le volet, recherche et commandes.",
+    "description": "Tabs, split, close pane, search and commands.",
+    "descriptionFr": "Onglets, diviser, fermer le volet, recherche et commandes.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#2D2D30",
@@ -169,7 +187,8 @@
   },
   "vlc": {
     "author": "Ombelle",
-    "description": "Lecture, plein écran, avancer/reculer, sous-titres et capture.",
+    "description": "Playback, full screen, forward/back, subtitles and snapshot.",
+    "descriptionFr": "Lecture, plein écran, avancer/reculer, sous-titres et capture.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#FF8800",
@@ -178,7 +197,8 @@
   },
   "vscode": {
     "author": "Ombelle",
-    "description": "Palette de commandes, recherche, formater, renommer et enregistrer.",
+    "description": "Command palette, search, format, rename and save.",
+    "descriptionFr": "Palette de commandes, recherche, formater, renommer et enregistrer.",
     "updated": "2026-12-22",
     "icon": {
       "color": "#007ACC",

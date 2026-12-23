@@ -1,0 +1,23 @@
+name: Remove my pack
+description: Take a pack you published out of the gallery.
+title: "Remove a pack"
+labels: ["pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only the GitHub account that published the pack can remove it. People who already installed it keep it.
+  - type: input
+    id: pack-id
+    attributes:
+      label: Pack ID
+      description: Filled in by Ombelle, don't change it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I want to remove this pack from the gallery.
+          required: true

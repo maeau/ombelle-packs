@@ -1,0 +1,21 @@
+name: Report a problem
+description: Something doesn't work in Ombelle.
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This message is public: don't include passwords or personal information. You can write in any language.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: What you were doing, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Technical details
+      description: Filled in by Ombelle. Check them, and remove anything you want.
