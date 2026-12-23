@@ -211,5 +211,60 @@
     "description": "Test",
     "updated": "2026-12-23",
     "community": true
+  },
+  "photocraft": {
+    "author": "Ombelle",
+    "description": "Tools, layers, selections, adjustments, filters, view and export.",
+    "descriptionFr": "Outils, calques, sélections, réglages, filtres, affichage et export.",
+    "updated": "2026-12-23",
+    "icon": {
+      "color": "#2F7BF5",
+      "letters": "Pc",
+      "ink": "#FFFFFF"
+    }
+  },
+  "vectorcraft": {
+    "author": "Ombelle",
+    "description": "Tools, objects, masks and paths, colors, view and export.",
+    "descriptionFr": "Outils, objets, masques et tracés, couleurs, affichage et export.",
+    "updated": "2026-12-23",
+    "icon": {
+      "color": "#E8573F",
+      "letters": "Vc",
+      "ink": "#FFFFFF"
+    }
+  },
+  "filmcraft": {
+    "author": "Ombelle",
+    "description": "Tools, trimming, marks, clips, transitions and export.",
+    "descriptionFr": "Outils, raccords, repères, clips, transitions et export.",
+    "updated": "2026-12-23",
+    "icon": {
+      "color": "#8B5CF6",
+      "letters": "Fc",
+      "ink": "#FFFFFF"
+    }
+  },
+  "effectcraft": {
+    "author": "Ombelle",
+    "description": "New layers, properties, keyframes, time, framing and render.",
+    "descriptionFr": "Nouveaux calques, propriétés, images clés, temps, cadrage et rendu.",
+    "updated": "2026-12-23",
+    "icon": {
+      "color": "#E0368F",
+      "letters": "Ec",
+      "ink": "#FFFFFF"
+    }
+  },
+  "designcraft": {
+    "author": "Ombelle",
+    "description": "Tools, image fitting, text, objects, pages, panels and export.",
+    "descriptionFr": "Outils, ajustement des images, texte, objets, pages, panneaux et export.",
+    "updated": "2026-12-23",
+    "icon": {
+      "color": "#7BB51C",
+      "letters": "Dc",
+      "ink": "#1A1A1A"
+    }
   }
 }
