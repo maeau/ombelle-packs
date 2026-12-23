@@ -6,14 +6,18 @@ import datetime, json, os, pathlib, re, sys, unicodedata, urllib.request
 
 root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / "tools"))
-from rules import check, clean
+from rules import HIDDEN, check, clean
 
 MAX = 256 * 1024
 PER_DAY = 3
+PER_ACCOUNT = 30
+MAX_INDEX = 1_800_000  # Ombelle refuse un index de plus de 2 Mo
 ATTACH = re.compile(r"https://github\.com/user-attachments/files/\d+/[\w.\-]+\.json")
 
 
 def done(ok, message):
+    # Le message reprend des mots du pack : ni mention, ni lien, ni mise en forme dans la réponse du robot.
+    message = re.sub(r"[\[\]<>`*]", "", HIDDEN.sub(" ", message)).replace("@", "@\u200b").replace("://", ": //")
     (root / "result.json").write_text(json.dumps({"ok": ok, "message": message}, ensure_ascii=False), encoding="utf-8")
     print(message)
     sys.exit(0)
@@ -70,7 +74,7 @@ if target:
         save_meta()
         done(True, "Ton pack est retiré de la galerie. Il disparaîtra d'Ombelle d'ici quelques minutes ; les personnes qui l'ont déjà installé le gardent.")
 
-description = " ".join(section(body, "Description").split())[:200]
+description = " ".join(HIDDEN.sub(" ", section(body, "Description")).split())[:200]
 raw = section(body, "Pack")
 m = ATTACH.search(raw)
 if m:
@@ -107,6 +111,12 @@ if exists and not is_mine(pid):
 mine_today = sum(1 for k, v in meta.items() if v.get("community") and v.get("author", "").lower() == user.lower() and v.get("updated") == today and k != pid)
 if mine_today >= PER_DAY:
     done(False, f"Tu as déjà publié {PER_DAY} packs aujourd'hui. Réessaie demain.")
+
+if not exists:
+    if sum(1 for v in meta.values() if v.get("community") and str(v.get("authorId", "")) == user_id) >= PER_ACCOUNT:
+        done(False, f"Tu as déjà {PER_ACCOUNT} packs dans la galerie. Supprimes-en un avant d'en proposer un autre.")
+    if (root / "index.json").stat().st_size > MAX_INDEX:
+        done(False, "La galerie est pleine pour le moment. Réessaie plus tard.")
 
 clean = {"name": pack["name"], "processes": pack["processes"], "items": pack.get("items", [])}
 for k in ("mergeWithDefault", "color"):
