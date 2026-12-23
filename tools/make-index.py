@@ -1,5 +1,5 @@
-"""Régénère index.json à partir de packs/*.json et de packs/meta.json (auteur, description).
-Usage : python tools/make-index.py"""
+"""Rebuilds index.json from packs/*.json and packs/meta.json (author, description).
+Usage: python tools/make-index.py"""
 import hashlib, json, pathlib, re, datetime, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from rules import check
@@ -11,22 +11,22 @@ HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
 PATH = re.compile(r"^[MmLlHhVvCcSsQqTtAaZz0-9eE\s.,\-]+$")
 
 def check_icon(icon, name):
-    """Icône du pack : couleur + tracé SVG 24×24 (Simple Icons, CC0) ou 1 à 3 initiales."""
-    assert HEX.match(icon.get("color", "")), f"{name} : couleur d'icône invalide"
-    assert "ink" not in icon or HEX.match(icon["ink"]), f"{name} : couleur d'encre invalide"
+    """Pack icon: color + 24×24 SVG path (Simple Icons, CC0) or 1 to 3 initials."""
+    assert HEX.match(icon.get("color", "")), f"{name}: invalid icon color"
+    assert "ink" not in icon or HEX.match(icon["ink"]), f"{name}: invalid ink color"
     if "path" in icon:
-        assert len(icon["path"]) <= 8000 and PATH.match(icon["path"]), f"{name} : tracé d'icône invalide"
+        assert len(icon["path"]) <= 8000 and PATH.match(icon["path"]), f"{name}: invalid icon path"
     else:
-        assert 1 <= len(icon.get("letters", "")) <= 3, f"{name} : initiales invalides"
+        assert 1 <= len(icon.get("letters", "")) <= 3, f"{name}: invalid initials"
     return icon
 
 def initials(name):
-    """« Apple Music » → « AM », « Notion » → « N »."""
+    """"Apple Music" gives "AM", "Notion" gives "N"."""
     words = re.findall(r"[^\W_]+", name)
     return "".join(w[0] for w in words[:2]).upper()
 
 def icon_for(m, pack, name):
-    """Icône de meta.json, sinon une pastille à la couleur du pack avec ses initiales."""
+    """Icon from meta.json, otherwise a badge in the pack's color with its initials."""
     if "icon" in m:
         return check_icon(m["icon"], name)
     if "color" not in pack or not initials(pack["name"]):
@@ -39,11 +39,11 @@ for f in sorted((root / "packs").glob("*.json")):
     if f.name == "meta.json":
         continue
     pid = f.stem
-    assert SAFE.match(pid), f"nom de fichier invalide : {f.name}"
+    assert SAFE.match(pid), f"invalid file name: {f.name}"
     data = f.read_bytes()
     pack = json.loads(data.decode("utf-8"))
     why = check(pack)
-    assert why is None, f"{f.name} refusé : {why}"
+    assert why is None, f"{f.name} declined: {why}"
     m = meta.get(pid, {})
     icon = icon_for(m, pack, f.name)
     packs.append({
@@ -52,6 +52,7 @@ for f in sorted((root / "packs").glob("*.json")):
         "author": m.get("author", ""),
         **({"authorId": m["authorId"]} if "authorId" in m else {}),
         "description": m.get("description", ""),
+        **({"descriptionFr": m["descriptionFr"]} if "descriptionFr" in m else {}),
         "processes": pack.get("processes", []),
         "file": f"packs/{f.name}",
         "sha256": hashlib.sha256(data).hexdigest(),
@@ -62,4 +63,4 @@ for f in sorted((root / "packs").glob("*.json")):
         **({"icon": icon} if icon else {}),
     })
 (root / "index.json").write_text(json.dumps({"version": 1, "packs": packs}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(f"{len(packs)} packs dans index.json")
+print(f"{len(packs)} packs in index.json")

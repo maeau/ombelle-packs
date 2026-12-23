@@ -1,7 +1,7 @@
-"""Robot de la galerie : lit une demande (ticket GitHub) et publie, met à jour ou supprime un pack.
-Seul le compte GitHub qui a publié un pack peut le mettre à jour ou le supprimer.
-Entrées (variables d'environnement, jamais interprétées par le shell) : ISSUE_BODY, ISSUE_USER, ISSUE_USER_ID.
-Écrit result.json : {"ok": bool, "message": "..."} pour le commentaire du ticket."""
+"""Gallery bot: reads a request (GitHub issue) and publishes, updates or removes a pack.
+Only the GitHub account that published a pack can update or remove it.
+Inputs (environment variables, never interpreted by the shell): ISSUE_BODY, ISSUE_USER, ISSUE_USER_ID.
+Writes result.json: {"ok": bool, "message": "..."} for the reply on the issue."""
 import datetime, json, os, pathlib, re, sys, unicodedata, urllib.request
 
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -11,12 +11,12 @@ from rules import HIDDEN, check, clean
 MAX = 256 * 1024
 PER_DAY = 3
 PER_ACCOUNT = 30
-MAX_INDEX = 1_800_000  # Ombelle refuse un index de plus de 2 Mo
+MAX_INDEX = 1_800_000  # Ombelle rejects an index over 2 MB
 ATTACH = re.compile(r"https://github\.com/user-attachments/files/\d+/[\w.\-]+\.json")
 
 
 def done(ok, message):
-    # Le message reprend des mots du pack : ni mention, ni lien, ni mise en forme dans la réponse du robot.
+    # The message repeats words from the pack: no mentions, links or formatting in the bot's reply.
     message = re.sub(r"[\[\]<>`*]", "", HIDDEN.sub(" ", message)).replace("@", "@\u200b").replace("://", ": //")
     (root / "result.json").write_text(json.dumps({"ok": ok, "message": message}, ensure_ascii=False), encoding="utf-8")
     print(message)
@@ -37,7 +37,7 @@ def slug(text):
 body = os.environ.get("ISSUE_BODY", "")
 user = os.environ.get("ISSUE_USER", "")
 if not re.fullmatch(r"[A-Za-z0-9\-]{1,39}", user):
-    done(False, "Compte GitHub invalide.")
+    done(False, "Invalid GitHub account.")
 
 user_id = os.environ.get("ISSUE_USER_ID", "")
 meta_path = root / "packs" / "meta.json"
@@ -50,7 +50,7 @@ def save_meta():
 
 
 def is_mine(pid):
-    """Le numéro de compte ne change jamais ; le nom, lui, peut être repris par quelqu'un d'autre."""
+    """The account number never changes; the name can be taken over by someone else."""
     m = meta.get(pid, {})
     if not m.get("community"):
         return False
@@ -59,20 +59,20 @@ def is_mine(pid):
     return m.get("author", "").lower() == user.lower()
 
 
-# Formulaires « mettre à jour » et « supprimer » : ils nomment un pack déjà publié.
-target = section(body, "Identifiant du pack")
+# "Update" and "remove" forms: they name a pack that is already published.
+target = section(body, "Pack ID")
 if target:
     if not re.fullmatch(r"[a-z0-9][a-z0-9\-]{0,60}", target) or not (root / "packs" / f"{target}.json").exists():
-        done(False, "Ce pack n'existe pas dans la galerie. Ouvre ce formulaire depuis Ombelle (Galerie, bouton crayon du pack) pour que l'identifiant soit le bon.")
+        done(False, "This pack isn't in the gallery. Open this form from Ombelle (Gallery, pencil button on the pack) so the ID is right.")
     if not is_mine(target):
-        done(False, "Seul le compte GitHub qui a publié ce pack peut le modifier ou le supprimer.")
+        done(False, "Only the GitHub account that published this pack can update or remove it.")
     if section(body, "Confirmation"):
         if not re.search(r"^- \[[xX]\]", section(body, "Confirmation"), re.M):
-            done(False, "La case de confirmation n'est pas cochée : le pack reste dans la galerie.")
+            done(False, "The confirmation box isn't ticked: the pack stays in the gallery.")
         (root / "packs" / f"{target}.json").unlink()
         del meta[target]
         save_meta()
-        done(True, "Ton pack est retiré de la galerie. Il disparaîtra d'Ombelle d'ici quelques minutes ; les personnes qui l'ont déjà installé le gardent.")
+        done(True, "Your pack has been removed from the gallery. It will disappear from Ombelle within a few minutes; people who already installed it keep it.")
 
 description = " ".join(HIDDEN.sub(" ", section(body, "Description")).split())[:200]
 raw = section(body, "Pack")
@@ -83,40 +83,40 @@ if m:
         with urllib.request.urlopen(req, timeout=15) as r:
             data = r.read(MAX + 1)
     except Exception:
-        done(False, "Impossible de lire le fichier joint. Colle plutôt le contenu du fichier dans le formulaire.")
+        done(False, "Couldn't read the attached file. Paste the file's content into the form instead.")
 else:
     raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw.strip())
     data = raw.encode("utf-8")
 if len(data) > MAX:
-    done(False, "Le pack est trop gros.")
+    done(False, "The pack is too large.")
 try:
     pack = json.loads(data.decode("utf-8-sig"))
 except Exception:
-    done(False, "Le contenu n'est pas un pack Ombelle (JSON illisible). Utilise le bouton « Exporter… » du pack dans Ombelle.")
+    done(False, "This isn't an Ombelle pack (unreadable JSON). Use the pack's “Export…” button in Ombelle.")
 
-color = section(body, "Couleur").upper()
+color = section(body, "Color").upper()
 if color and isinstance(pack, dict):
     if not re.fullmatch(r"#?[0-9A-F]{6}", color):
-        done(False, "La couleur doit être écrite comme #F5792A.")
+        done(False, "The color must be written like #F5792A.")
     pack["color"] = "#" + color.lstrip("#")
 
 why = check(clean(pack))
 if why:
-    done(False, f"Pack refusé par la vérification de sécurité : {why}. Les packs de la galerie ne peuvent contenir que des raccourcis, des textes courts, des actions intégrées et des sous-dossiers.")
+    done(False, f"Pack declined by the safety check: {why}. Gallery packs can only contain shortcuts, short texts, built-in actions and subfolders.")
 
 pid = target or f"{slug(pack['name']) or 'pack'}-{slug(user)}"[:60].strip("-")
 exists = (root / "packs" / f"{pid}.json").exists()
 if exists and not is_mine(pid):
-    done(False, "Ce nom de pack est réservé. Change le nom du pack et propose-le à nouveau.")
+    done(False, "This pack name is taken. Rename the pack and share it again.")
 mine_today = sum(1 for k, v in meta.items() if v.get("community") and v.get("author", "").lower() == user.lower() and v.get("updated") == today and k != pid)
 if mine_today >= PER_DAY:
-    done(False, f"Tu as déjà publié {PER_DAY} packs aujourd'hui. Réessaie demain.")
+    done(False, f"You already published {PER_DAY} packs today. Try again tomorrow.")
 
 if not exists:
     if sum(1 for v in meta.values() if v.get("community") and str(v.get("authorId", "")) == user_id) >= PER_ACCOUNT:
-        done(False, f"Tu as déjà {PER_ACCOUNT} packs dans la galerie. Supprimes-en un avant d'en proposer un autre.")
+        done(False, f"You already have {PER_ACCOUNT} packs in the gallery. Remove one before sharing another.")
     if (root / "index.json").stat().st_size > MAX_INDEX:
-        done(False, "La galerie est pleine pour le moment. Réessaie plus tard.")
+        done(False, "The gallery is full right now. Try again later.")
 
 clean = {"name": pack["name"], "processes": pack["processes"], "items": pack.get("items", [])}
 for k in ("mergeWithDefault", "color"):
@@ -126,4 +126,4 @@ for k in ("mergeWithDefault", "color"):
 description = description or meta.get(pid, {}).get("description", "")
 meta[pid] = {"author": user, **({"authorId": int(user_id)} if user_id.isdigit() else {}), "description": description, "updated": today, "community": True}
 save_meta()
-done(True, f"Merci ! Ton pack « {pack['name']} » {'est mis à jour' if exists else 'est publié'} dans la galerie. Il apparaîtra dans Ombelle d'ici quelques minutes.")
+done(True, f"Thank you! Your pack “{pack['name']}” has been {'updated' if exists else 'published'} in the gallery. It will show up in Ombelle within a few minutes.")

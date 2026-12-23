@@ -5,7 +5,8 @@
       "id": "after-effects",
       "name": "After Effects",
       "author": "Ombelle",
-      "description": "Nouvelle composition, précomposer, scinder, aperçu et rendu.",
+      "description": "New composition, precompose, split, preview and render.",
+      "descriptionFr": "Nouvelle composition, précomposer, scinder, aperçu et rendu.",
       "processes": [
         "afterfx"
       ],
@@ -25,7 +26,8 @@
       "id": "audacity",
       "name": "Audacity",
       "author": "Ombelle",
-      "description": "Lecture, enregistrement, découpe, silence, repères et export.",
+      "description": "Playback, recording, cutting, silence, markers and export.",
+      "descriptionFr": "Lecture, enregistrement, découpe, silence, repères et export.",
       "processes": [
         "Audacity"
       ],
@@ -44,7 +46,8 @@
       "id": "blender",
       "name": "Blender",
       "author": "Ombelle",
-      "description": "Ajouter, rechercher, mode édition, vue caméra et rendu.",
+      "description": "Add, search, edit mode, camera view and render.",
+      "descriptionFr": "Ajouter, rechercher, mode édition, vue caméra et rendu.",
       "processes": [
         "blender"
       ],
@@ -63,7 +66,8 @@
       "id": "canva",
       "name": "Canva",
       "author": "Ombelle",
-      "description": "Formes, texte, dupliquer et grouper (application Canva pour Windows).",
+      "description": "Shapes, text, duplicate and group (Canva app for Windows).",
+      "descriptionFr": "Formes, texte, dupliquer et grouper (application Canva pour Windows).",
       "processes": [
         "Canva"
       ],
@@ -82,7 +86,8 @@
       "id": "davinci-resolve",
       "name": "DaVinci Resolve",
       "author": "Ombelle",
-      "description": "Outils de montage, coupe, points d'entrée et de sortie, magnétisme.",
+      "description": "Editing tools, cutting, in and out points, snapping.",
+      "descriptionFr": "Outils de montage, coupe, points d'entrée et de sortie, magnétisme.",
       "processes": [
         "Resolve"
       ],
@@ -101,7 +106,8 @@
       "id": "figma",
       "name": "Figma",
       "author": "Ombelle",
-      "description": "Grouper, frame, composant, auto layout, masque et export.",
+      "description": "Group, frame, component, auto layout, mask and export.",
+      "descriptionFr": "Grouper, frame, composant, auto layout, masque et export.",
       "processes": [
         "figma"
       ],
@@ -120,7 +126,8 @@
       "id": "gimp",
       "name": "GIMP",
       "author": "Ombelle",
-      "description": "Les outils de base (pinceau, gomme, sélection, texte) et l'export.",
+      "description": "The basic tools (brush, eraser, selection, text) and export.",
+      "descriptionFr": "Les outils de base (pinceau, gomme, sélection, texte) et l'export.",
       "processes": [
         "gimp-2.10",
         "gimp-3.0",
@@ -141,7 +148,8 @@
       "id": "illustrator",
       "name": "Illustrator",
       "author": "Ombelle",
-      "description": "Grouper, vectoriser le texte, masque, ordre des objets et export.",
+      "description": "Group, outline text, mask, object order and export.",
+      "descriptionFr": "Grouper, vectoriser le texte, masque, ordre des objets et export.",
       "processes": [
         "illustrator"
       ],
@@ -161,7 +169,8 @@
       "id": "indesign",
       "name": "InDesign",
       "author": "Ombelle",
-      "description": "Outils de base, importer, aperçu, vectoriser et exporter.",
+      "description": "Basic tools, place, preview, outline and export.",
+      "descriptionFr": "Outils de base, importer, aperçu, vectoriser et exporter.",
       "processes": [
         "InDesign"
       ],
@@ -181,7 +190,8 @@
       "id": "lightroom",
       "name": "Lightroom Classic",
       "author": "Ombelle",
-      "description": "Modules, recadrage, tri des photos (retenir, rejeter) et export.",
+      "description": "Modules, cropping, photo sorting (pick, reject) and export.",
+      "descriptionFr": "Modules, recadrage, tri des photos (retenir, rejeter) et export.",
       "processes": [
         "Lightroom"
       ],
@@ -201,7 +211,8 @@
       "id": "notion",
       "name": "Notion",
       "author": "Ombelle",
-      "description": "Recherche, nouvelle page, commentaire, lien et code.",
+      "description": "Search, new page, comment, link and code.",
+      "descriptionFr": "Recherche, nouvelle page, commentaire, lien et code.",
       "processes": [
         "notion"
       ],
@@ -220,7 +231,8 @@
       "id": "obsidian",
       "name": "Obsidian",
       "author": "Ombelle",
-      "description": "Palette de commandes, notes, recherche, graphe et lecture/édition.",
+      "description": "Command palette, notes, search, graph and reading/editing.",
+      "descriptionFr": "Palette de commandes, notes, recherche, graphe et lecture/édition.",
       "processes": [
         "Obsidian"
       ],
@@ -239,7 +251,8 @@
       "id": "photoshop",
       "name": "Photoshop",
       "author": "Ombelle",
-      "description": "Calques, transformer, sélection, taille de l'image et export.",
+      "description": "Layers, transform, selection, image size and export.",
+      "descriptionFr": "Calques, transformer, sélection, taille de l'image et export.",
       "processes": [
         "photoshop"
       ],
@@ -259,7 +272,8 @@
       "id": "premiere-pro",
       "name": "Premiere Pro",
       "author": "Ombelle",
-      "description": "Couper, supprimer en comblant, lecture, repères et export.",
+      "description": "Cut, ripple delete, playback, markers and export.",
+      "descriptionFr": "Couper, supprimer en comblant, lecture, repères et export.",
       "processes": [
         "adobe premiere pro"
       ],
@@ -279,7 +293,8 @@
       "id": "slack",
       "name": "Slack",
       "author": "Ombelle",
-      "description": "Aller à, non lus, fils, nouveau message, statut et huddle.",
+      "description": "Jump to, unreads, threads, new message, status and huddle.",
+      "descriptionFr": "Aller à, non lus, fils, nouveau message, statut et huddle.",
       "processes": [
         "slack"
       ],
@@ -298,7 +313,8 @@
       "id": "terminal",
       "name": "Terminal",
       "author": "Ombelle",
-      "description": "Onglets, diviser, fermer le volet, recherche et commandes.",
+      "description": "Tabs, split, close pane, search and commands.",
+      "descriptionFr": "Onglets, diviser, fermer le volet, recherche et commandes.",
       "processes": [
         "windowsterminal"
       ],
@@ -317,7 +333,8 @@
       "id": "unity",
       "name": "Unity",
       "author": "Ombelle",
-      "description": "Outils de la scène, cadrer, dupliquer et lancer le jeu.",
+      "description": "Scene tools, frame, duplicate and play the game.",
+      "descriptionFr": "Outils de la scène, cadrer, dupliquer et lancer le jeu.",
       "processes": [
         "Unity"
       ],
@@ -336,7 +353,8 @@
       "id": "vlc",
       "name": "VLC",
       "author": "Ombelle",
-      "description": "Lecture, plein écran, avancer/reculer, sous-titres et capture.",
+      "description": "Playback, full screen, forward/back, subtitles and snapshot.",
+      "descriptionFr": "Lecture, plein écran, avancer/reculer, sous-titres et capture.",
       "processes": [
         "vlc"
       ],
@@ -355,7 +373,8 @@
       "id": "vscode",
       "name": "VS Code",
       "author": "Ombelle",
-      "description": "Palette de commandes, recherche, formater, renommer et enregistrer.",
+      "description": "Command palette, search, format, rename and save.",
+      "descriptionFr": "Palette de commandes, recherche, formater, renommer et enregistrer.",
       "processes": [
         "code",
         "cursor",
@@ -376,7 +395,8 @@
       "id": "zen",
       "name": "Zen Browser",
       "author": "Ombelle",
-      "description": "Onglets, lien de la page, recherche, fenêtre privée et téléchargements.",
+      "description": "Tabs, page link, search, private window and downloads.",
+      "descriptionFr": "Onglets, lien de la page, recherche, fenêtre privée et téléchargements.",
       "processes": [
         "zen"
       ],

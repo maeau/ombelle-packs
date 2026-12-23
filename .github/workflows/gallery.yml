@@ -1,4 +1,4 @@
-name: Publier, mettre à jour ou supprimer un pack
+name: Publish, update or remove a pack
 on:
   issues:
     types: [opened, edited]
@@ -6,10 +6,10 @@ permissions:
   contents: write
   issues: write
 concurrency:
-  group: galerie
+  group: gallery
   cancel-in-progress: false
 jobs:
-  publier:
+  publish:
     if: contains(github.event.issue.labels.*.name, 'pack') && github.event.issue.state == 'open'
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -18,24 +18,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Vérifier et ajouter le pack
+      - name: Check and add the pack
         env:
-          # Le texte du ticket passe par une variable : il n'est jamais lu comme une commande.
+          # The issue text goes through a variable: it's never read as a command.
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_USER: ${{ github.event.issue.user.login }}
           ISSUE_USER_ID: ${{ github.event.issue.user.id }}
         run: python -I tools/submit.py
-      - name: Publier
+      - name: Publish
         run: |
           if python -I -c "import json,sys; sys.exit(0 if json.load(open('result.json'))['ok'] else 1)"; then
             python -I tools/make-index.py
-            git config user.name "ombelle-galerie[bot]"
+            git config user.name "ombelle-gallery[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A packs index.json
-            # Rien à publier si le pack envoyé est identique à celui en ligne.
-            git diff --cached --quiet || { git commit -m "Pack de la communauté (#${{ github.event.issue.number }})" && git push; }
+            # Nothing to publish if the pack is identical to the one online.
+            git diff --cached --quiet || { git commit -m "Community pack (#${{ github.event.issue.number }})" && git push; }
           fi
-      - name: Répondre
+      - name: Reply
         uses: actions/github-script@v7
         with:
           script: |
@@ -44,4 +44,4 @@ jobs:
             const issue = { owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number };
             await github.rest.issues.createComment({ ...issue, body: (r.ok ? '✅ ' : '❌ ') + r.message });
             if (r.ok) await github.rest.issues.update({ ...issue, state: 'closed', state_reason: 'completed' });
-            else await github.rest.issues.addLabels({ ...issue, labels: ['refusé'] });
+            else await github.rest.issues.addLabels({ ...issue, labels: ['declined'] });

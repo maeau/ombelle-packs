@@ -1,33 +1,28 @@
-# Galerie de packs Ombelle
-
-Packs d'apps partagés par la communauté pour [Ombelle](https://github.com/maeau). L'app lit ce dépôt en lecture seule et installe un pack en un clic.
-
-## Proposer un pack
-1. Dans Ombelle, ouvre ton pack (Packs d'apps) et clique sur **Exporter…**.
-2. Remplis le formulaire [Proposer un pack](https://github.com/maeau/ombelle-packs/issues/new?template=proposer-un-pack.yml) (compte GitHub gratuit) et glisses-y le fichier.
-3. Un robot vérifie le pack. S'il respecte les règles, il est publié tout de suite dans la galerie ; sinon il t'explique pourquoi. 3 packs par personne et par jour au maximum. Ombelle peut retirer un pack à tout moment.
-
-## Mettre à jour ou supprimer son pack
-Dans Ombelle, ouvre la galerie et clique sur le crayon de ton pack. Le formulaire s'ouvre avec le bon identifiant ; le robot vérifie que tu es sur le compte GitHub qui a publié le pack, puis applique ta demande.
-
-## Règles
-- Seulement des raccourcis, textes et actions intégrées : **aucun pack qui lance un programme** n'est accepté.
-- Pas d'images ni de chemins de fichiers.
-- Un pack par logiciel et par usage ; nom clair, description courte.
-
-## Ajouter un pack (mainteneurs)
-1. Mettre le fichier dans `packs/<id>.json` (id en minuscules, chiffres et tirets).
-2. Ajouter son auteur et sa description dans `packs/meta.json`.
-3. Lancer `python tools/make-index.py` : il calcule l'empreinte SHA-256 de chaque pack (l'app refuse un pack qui ne correspond pas) et refuse les packs qui lancent des programmes.
-4. Committer `index.json` avec le pack.
-
----
-
 # Ombelle pack gallery
-Community app packs for Ombelle. Export a pack from Ombelle and share it on the Ombelle Discord; packs are reviewed before being added. Packs that launch programs are never accepted.
 
-## Couleur
-`color` dans le fichier du pack (ex. `#F5792A`) teinte la roue du logiciel. Ombelle l'écrit toute seule à l'export : la couleur choisie par l'auteur, sinon celle détectée sur l'icône du logiciel. Sans icône, le pack reçoit une pastille de cette couleur avec ses initiales.
+App packs shared by the community for Ombelle, a shortcut wheel for Windows. The app reads this repository and installs a pack in one click.
 
-## Icônes
-Chaque pack peut avoir une icône dans `packs/meta.json` (`icon`) : une couleur et soit un tracé SVG 24×24 (seulement des tracés du projet [Simple Icons](https://simpleicons.org), sous licence CC0), soit 1 à 3 initiales. Les marques restent à leurs propriétaires. Dans Ombelle, si le logiciel est installé sur le PC, c'est sa vraie icône qui s'affiche.
+## Share a pack
+1. In Ombelle, open your pack (App packs) and click **Export…**.
+2. Fill in the [Share a pack](https://github.com/maeau/ombelle-packs/issues/new?template=share-a-pack.yml) form (free GitHub account) and drop the file in it.
+3. A bot checks the pack. If it follows the rules, it's published right away; otherwise the bot tells you why. Up to 3 packs per person per day. Ombelle can remove a pack at any time.
+
+## Update or remove your pack
+In Ombelle, open the gallery and click the pencil on your pack. The form opens with the right ID. The bot checks that you use the GitHub account that published the pack, then applies your request.
+
+## Rules
+- Only shortcuts, short texts, built-in actions and subfolders. **Packs that launch programs are never accepted.**
+- No images or file paths.
+- One pack per app and use, with a clear name and a short description.
+
+## Color
+`color` in the pack file (like `#F5792A`) tints the app's wheel. Ombelle writes it on export: the color chosen by the author, or the one detected from the app's icon.
+
+## Icons
+A pack can have an icon in `packs/meta.json` (`icon`): a color, plus either a 24×24 SVG path (only from [Simple Icons](https://simpleicons.org), CC0 license) or 1 to 3 initials. Without one, the pack gets a badge with its color and initials. Trademarks belong to their owners. If the app is installed on the PC, Ombelle shows its real icon.
+
+## Add a pack (maintainers)
+1. Put the file in `packs/<id>.json` (lowercase letters, digits and dashes).
+2. Add its author and description to `packs/meta.json`. `descriptionFr` is optional and shown when Ombelle is in French.
+3. Run `python tools/make-index.py`. It computes the SHA-256 of each pack (the app rejects a pack that doesn't match) and rejects packs that break the rules.
+4. Commit `index.json` with the pack.
