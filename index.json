@@ -216,6 +216,29 @@
       }
     },
     {
+      "id": "fl-studio",
+      "name": "FL Studio",
+      "author": "Ombelle",
+      "description": "Playback, windows, tools, piano roll, patterns, recording and export.",
+      "descriptionFr": "Lecture, fenêtres, outils, piano roll, patterns, enregistrement et export.",
+      "processes": [
+        "FL64",
+        "FL"
+      ],
+      "app": "FL Studio",
+      "file": "packs/fl-studio.json",
+      "sha256": "3f92ba73c839b901d57176e8245553e035fa39d2cfb47cf55e7100489b138339",
+      "cells": 10,
+      "updated": "2026-12-23",
+      "official": true,
+      "color": "#F58220",
+      "icon": {
+        "color": "#F58220",
+        "letters": "FL",
+        "ink": "#1A1A1A"
+      }
+    },
+    {
       "id": "gimp",
       "name": "GIMP",
       "author": "Ombelle",

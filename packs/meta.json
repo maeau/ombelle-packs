@@ -266,5 +266,16 @@
       "letters": "Dc",
       "ink": "#1A1A1A"
     }
+  },
+  "fl-studio": {
+    "author": "Ombelle",
+    "description": "Playback, windows, tools, piano roll, patterns, recording and export.",
+    "descriptionFr": "Lecture, fenêtres, outils, piano roll, patterns, enregistrement et export.",
+    "updated": "2026-12-23",
+    "icon": {
+      "color": "#F58220",
+      "letters": "FL",
+      "ink": "#1A1A1A"
+    }
   }
 }

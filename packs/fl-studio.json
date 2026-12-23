@@ -1,0 +1,335 @@
+{
+  "name": "FL Studio",
+  "app": "FL Studio",
+  "processes": [
+    "FL64",
+    "FL"
+  ],
+  "color": "#F58220",
+  "items": [
+    {
+      "label": "Lecture / stop",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "Enregistrer le son",
+      "icon": "E7C8",
+      "action": "keys",
+      "value": "R"
+    },
+    {
+      "label": "Pattern / morceau",
+      "icon": "E8AB",
+      "action": "keys",
+      "value": "L"
+    },
+    {
+      "label": "Annuler / rétablir",
+      "icon": "E7A7",
+      "action": "keys",
+      "value": "Ctrl+Z"
+    },
+    {
+      "label": "Fenêtres",
+      "icon": "E7C4",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Playlist",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "F5"
+        },
+        {
+          "label": "Channel rack",
+          "icon": "E80A",
+          "action": "keys",
+          "value": "F6"
+        },
+        {
+          "label": "Piano roll",
+          "icon": "E8D6",
+          "action": "keys",
+          "value": "F7"
+        },
+        {
+          "label": "Plugin picker",
+          "icon": "E710",
+          "action": "keys",
+          "value": "F8"
+        },
+        {
+          "label": "Mixeur",
+          "icon": "E9E9",
+          "action": "keys",
+          "value": "F9"
+        },
+        {
+          "label": "Navigateur",
+          "icon": "EC50",
+          "action": "keys",
+          "value": "Alt+F8"
+        },
+        {
+          "label": "Tout ranger",
+          "icon": "F0E2",
+          "action": "keys",
+          "value": "Ctrl+Shift+H"
+        },
+        {
+          "label": "Tout fermer",
+          "icon": "E711",
+          "action": "keys",
+          "value": "F12"
+        }
+      ]
+    },
+    {
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Dessiner",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Peindre",
+          "icon": "E771",
+          "action": "keys",
+          "value": "B"
+        },
+        {
+          "label": "Effacer",
+          "icon": "E74D",
+          "action": "keys",
+          "value": "D"
+        },
+        {
+          "label": "Rendre muet",
+          "icon": "E74F",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Trancher",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "C"
+        },
+        {
+          "label": "Faire glisser",
+          "icon": "E7C2",
+          "action": "keys",
+          "value": "S"
+        },
+        {
+          "label": "Sélectionner",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "E"
+        },
+        {
+          "label": "Écouter",
+          "icon": "E767",
+          "action": "keys",
+          "value": "Y"
+        }
+      ]
+    },
+    {
+      "label": "Piano roll",
+      "icon": "E8D6",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Quantifier",
+          "icon": "E80A",
+          "action": "keys",
+          "value": "Ctrl+Q"
+        },
+        {
+          "label": "Legato",
+          "icon": "E8D6",
+          "action": "keys",
+          "value": "Ctrl+L"
+        },
+        {
+          "label": "Hacher",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "Ctrl+U"
+        },
+        {
+          "label": "Strum",
+          "icon": "E90B",
+          "action": "keys",
+          "value": "Alt+S"
+        },
+        {
+          "label": "Arpège",
+          "icon": "E9D9",
+          "action": "keys",
+          "value": "Alt+A"
+        },
+        {
+          "label": "Notes au hasard",
+          "icon": "E8B1",
+          "action": "keys",
+          "value": "Alt+R"
+        },
+        {
+          "label": "Riff machine",
+          "icon": "E945",
+          "action": "keys",
+          "value": "Alt+E"
+        },
+        {
+          "label": "Accords",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Alt+P"
+        }
+      ]
+    },
+    {
+      "label": "Patterns",
+      "icon": "E80A",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Nouveau pattern",
+          "icon": "E710",
+          "action": "keys",
+          "value": "F4"
+        },
+        {
+          "label": "Renommer",
+          "icon": "E8AC",
+          "action": "keys",
+          "value": "F2"
+        },
+        {
+          "label": "Cloner",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        },
+        {
+          "label": "Dupliquer à droite",
+          "icon": "E72A",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Coller les notes",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+G"
+        },
+        {
+          "label": "Tout désélectionner",
+          "icon": "E8E6",
+          "action": "keys",
+          "value": "Ctrl+D"
+        }
+      ]
+    },
+    {
+      "label": "Enregistrement et tempo",
+      "icon": "E720",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Métronome",
+          "icon": "E916",
+          "action": "keys",
+          "value": "Ctrl+M"
+        },
+        {
+          "label": "Décompte",
+          "icon": "E823",
+          "action": "keys",
+          "value": "Ctrl+P"
+        },
+        {
+          "label": "Attendre une note",
+          "icon": "E769",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Saisie pas à pas",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "Ctrl+E"
+        },
+        {
+          "label": "Clavier du PC en piano",
+          "icon": "E765",
+          "action": "keys",
+          "value": "Ctrl+T"
+        },
+        {
+          "label": "Couper tous les sons",
+          "icon": "E74F",
+          "action": "keys",
+          "value": "Ctrl+H"
+        }
+      ]
+    },
+    {
+      "label": "Projet",
+      "icon": "E8B7",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Enregistrer",
+          "icon": "E74E",
+          "action": "keys",
+          "value": "Ctrl+S"
+        },
+        {
+          "label": "Nouvelle version",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+N"
+        },
+        {
+          "label": "Enregistrer sous",
+          "icon": "E792",
+          "action": "keys",
+          "value": "Ctrl+Shift+S"
+        },
+        {
+          "label": "Ouvrir",
+          "icon": "E8E5",
+          "action": "keys",
+          "value": "Ctrl+O"
+        },
+        {
+          "label": "Exporter en WAV",
+          "icon": "EDE1",
+          "action": "keys",
+          "value": "Ctrl+R"
+        },
+        {
+          "label": "Exporter en MP3",
+          "icon": "E8D6",
+          "action": "keys",
+          "value": "Ctrl+Shift+R"
+        }
+      ]
+    }
+  ]
+}
