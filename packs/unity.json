@@ -1,31 +1,20 @@
 {
   "name": "Unity",
+  "app": "Unity",
   "processes": [
     "Unity"
   ],
   "color": "#C4CAD4",
   "items": [
     {
-      "label": "Déplacer",
-      "icon": "E7C2",
+      "label": "Lancer le jeu",
+      "icon": "E768",
       "action": "keys",
-      "value": "W"
-    },
-    {
-      "label": "Pivoter",
-      "icon": "E7AD",
-      "action": "keys",
-      "value": "E"
-    },
-    {
-      "label": "Redimensionner",
-      "icon": "E740",
-      "action": "keys",
-      "value": "R"
+      "value": "Ctrl+P"
     },
     {
       "label": "Cadrer",
-      "icon": "E8A3",
+      "icon": "E7A8",
       "action": "keys",
       "value": "F"
     },
@@ -36,22 +25,188 @@
       "value": "Ctrl+D"
     },
     {
-      "label": "Lancer le jeu",
-      "icon": "E768",
-      "action": "keys",
-      "value": "Ctrl+P"
-    },
-    {
       "label": "Enregistrer",
       "icon": "E74E",
       "action": "keys",
       "value": "Ctrl+S"
     },
     {
-      "label": "Annuler",
+      "label": "Défaire",
       "icon": "E7A7",
       "action": "keys",
       "value": "Ctrl+Z"
+    },
+    {
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Déplacer",
+          "icon": "E7C2",
+          "action": "keys",
+          "value": "W"
+        },
+        {
+          "label": "Pivoter",
+          "icon": "E7AD",
+          "action": "keys",
+          "value": "E"
+        },
+        {
+          "label": "Redimensionner",
+          "icon": "E740",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Outil rectangle",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Pivot / centre",
+          "icon": "E718",
+          "action": "keys",
+          "value": "Z"
+        },
+        {
+          "label": "Local / global",
+          "icon": "E774",
+          "action": "keys",
+          "value": "X"
+        }
+      ]
+    },
+    {
+      "label": "Jeu",
+      "icon": "E7FC",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Pause",
+          "icon": "E769",
+          "action": "keys",
+          "value": "Ctrl+Shift+P"
+        },
+        {
+          "label": "Image par image",
+          "icon": "E893",
+          "action": "keys",
+          "value": "Ctrl+Alt+P"
+        }
+      ]
+    },
+    {
+      "label": "Objets",
+      "icon": "E7B8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Objet vide",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+Shift+N"
+        },
+        {
+          "label": "Enfant vide",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Alt+Shift+N"
+        },
+        {
+          "label": "Amener à la vue",
+          "icon": "E890",
+          "action": "keys",
+          "value": "Ctrl+Alt+F"
+        },
+        {
+          "label": "Aligner sur la vue",
+          "icon": "E722",
+          "action": "keys",
+          "value": "Ctrl+Shift+F"
+        }
+      ]
+    },
+    {
+      "label": "Fenêtres",
+      "icon": "E8A0",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Scène",
+          "icon": "E80A",
+          "action": "keys",
+          "value": "Ctrl+1"
+        },
+        {
+          "label": "Jeu",
+          "icon": "E7FC",
+          "action": "keys",
+          "value": "Ctrl+2"
+        },
+        {
+          "label": "Inspecteur",
+          "icon": "E946",
+          "action": "keys",
+          "value": "Ctrl+3"
+        },
+        {
+          "label": "Hiérarchie",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+4"
+        },
+        {
+          "label": "Projet",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+5"
+        },
+        {
+          "label": "Animation",
+          "icon": "E714",
+          "action": "keys",
+          "value": "Ctrl+6"
+        },
+        {
+          "label": "Console",
+          "icon": "E756",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        }
+      ]
+    },
+    {
+      "label": "Projet",
+      "icon": "E8B7",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Compiler et lancer",
+          "icon": "E768",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Réglages de build",
+          "icon": "E713",
+          "action": "keys",
+          "value": "Ctrl+Shift+B"
+        },
+        {
+          "label": "Actualiser",
+          "icon": "E72C",
+          "action": "keys",
+          "value": "Ctrl+R"
+        }
+      ]
     }
   ]
 }

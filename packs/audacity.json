@@ -1,5 +1,6 @@
 {
   "name": "Audacity",
+  "app": "Audacity",
   "processes": [
     "Audacity"
   ],
@@ -12,46 +13,196 @@
       "value": "Space"
     },
     {
-      "label": "Enregistrer",
+      "label": "Enregistrer le son",
       "icon": "E7C8",
       "action": "keys",
       "value": "R"
     },
     {
-      "label": "Couper",
+      "label": "Scinder",
       "icon": "E8C6",
       "action": "keys",
-      "value": "Ctrl+X"
+      "value": "Ctrl+I"
     },
     {
-      "label": "Silence",
-      "icon": "E74F",
+      "label": "Dupliquer",
+      "icon": "E8C8",
       "action": "keys",
-      "value": "Ctrl+L"
+      "value": "Ctrl+D"
     },
     {
-      "label": "Ajouter un repère",
+      "label": "Montage",
+      "icon": "E8C6",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Couper",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "Ctrl+X"
+        },
+        {
+          "label": "Supprimer",
+          "icon": "E74D",
+          "action": "keys",
+          "value": "Ctrl+K"
+        },
+        {
+          "label": "Garder la sélection",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "Ctrl+T"
+        },
+        {
+          "label": "Silence",
+          "icon": "E74F",
+          "action": "keys",
+          "value": "Ctrl+L"
+        },
+        {
+          "label": "Passages à zéro",
+          "icon": "E9D9",
+          "action": "keys",
+          "value": "Z"
+        }
+      ]
+    },
+    {
+      "label": "Enregistrement",
+      "icon": "E720",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Nouvelle piste",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Shift+R"
+        },
+        {
+          "label": "Pause",
+          "icon": "E769",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Reprendre avant l'erreur",
+          "icon": "E7A7",
+          "action": "keys",
+          "value": "Shift+D"
+        }
+      ]
+    },
+    {
+      "label": "Marqueurs",
       "icon": "E8EC",
-      "action": "keys",
-      "value": "Ctrl+B"
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Ajouter un repère",
+          "icon": "E8EC",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Repère à la lecture",
+          "icon": "E768",
+          "action": "keys",
+          "value": "Ctrl+M"
+        }
+      ]
     },
     {
-      "label": "Zoom avant",
-      "icon": "E8A3",
-      "action": "keys",
-      "value": "Ctrl+1"
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Zoom avant",
+          "icon": "E8A3",
+          "action": "keys",
+          "value": "Ctrl+1"
+        },
+        {
+          "label": "Zoom normal",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+2"
+        },
+        {
+          "label": "Zoom arrière",
+          "icon": "E71E",
+          "action": "keys",
+          "value": "Ctrl+3"
+        },
+        {
+          "label": "Zoomer la sélection",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "Ctrl+E"
+        },
+        {
+          "label": "Tout voir",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+F"
+        }
+      ]
     },
     {
-      "label": "Exporter le son",
-      "icon": "EDE1",
-      "action": "keys",
-      "value": "Ctrl+Shift+E"
+      "label": "Pistes",
+      "icon": "E8FD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Tout couper",
+          "icon": "E74F",
+          "action": "keys",
+          "value": "Ctrl+U"
+        },
+        {
+          "label": "Tout réactiver",
+          "icon": "E767",
+          "action": "keys",
+          "value": "Ctrl+Shift+U"
+        },
+        {
+          "label": "Lire en boucle",
+          "icon": "E8EE",
+          "action": "keys",
+          "value": "L"
+        }
+      ]
     },
     {
-      "label": "Annuler",
-      "icon": "E7A7",
-      "action": "keys",
-      "value": "Ctrl+Z"
+      "label": "Fichier",
+      "icon": "E8A5",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Exporter le son",
+          "icon": "E898",
+          "action": "keys",
+          "value": "Ctrl+Shift+E"
+        },
+        {
+          "label": "Importer un son",
+          "icon": "E896",
+          "action": "keys",
+          "value": "Ctrl+Shift+I"
+        },
+        {
+          "label": "Enregistrer le projet",
+          "icon": "E74E",
+          "action": "keys",
+          "value": "Ctrl+S"
+        }
+      ]
     }
   ]
 }

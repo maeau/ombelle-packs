@@ -1,21 +1,16 @@
 {
   "name": "DaVinci Resolve",
+  "app": "DaVinci Resolve",
   "processes": [
     "Resolve"
   ],
   "color": "#FF6B5B",
   "items": [
     {
-      "label": "Sélection",
-      "icon": "E8B0",
+      "label": "Lecture / pause",
+      "icon": "E768",
       "action": "keys",
-      "value": "A"
-    },
-    {
-      "label": "Lame",
-      "icon": "E8C6",
-      "action": "keys",
-      "value": "B"
+      "value": "Space"
     },
     {
       "label": "Couper ici",
@@ -24,34 +19,250 @@
       "value": "Ctrl+B"
     },
     {
-      "label": "Point d'entrée",
-      "icon": "E7B5",
+      "label": "Supprimer + combler",
+      "icon": "E74D",
       "action": "keys",
-      "value": "I"
-    },
-    {
-      "label": "Point de sortie",
-      "icon": "E7B5",
-      "action": "keys",
-      "value": "O"
-    },
-    {
-      "label": "Lecture / pause",
-      "icon": "E768",
-      "action": "keys",
-      "value": "Space"
+      "value": "Shift+Delete"
     },
     {
       "label": "Magnétisme",
-      "icon": "E71C",
+      "icon": "E718",
       "action": "keys",
       "value": "N"
     },
     {
-      "label": "Annuler",
-      "icon": "E7A7",
-      "action": "keys",
-      "value": "Ctrl+Z"
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Sélection",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "A"
+        },
+        {
+          "label": "Ajuster",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Lame",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "B"
+        },
+        {
+          "label": "Ajuster la timeline",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Shift+Z"
+        },
+        {
+          "label": "Plein écran",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+F"
+        }
+      ]
+    },
+    {
+      "label": "Montage",
+      "icon": "E70F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Insérer",
+          "icon": "E710",
+          "action": "keys",
+          "value": "F9"
+        },
+        {
+          "label": "Écraser",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "F10"
+        },
+        {
+          "label": "Remplacer",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "F11"
+        },
+        {
+          "label": "Placer au-dessus",
+          "icon": "E74A",
+          "action": "keys",
+          "value": "F12"
+        },
+        {
+          "label": "Ajouter à la fin",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "Shift+F12"
+        },
+        {
+          "label": "Transition",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Ctrl+T"
+        }
+      ]
+    },
+    {
+      "label": "Marquer",
+      "icon": "E8EC",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Point d'entrée",
+          "icon": "E892",
+          "action": "keys",
+          "value": "I"
+        },
+        {
+          "label": "Point de sortie",
+          "icon": "E893",
+          "action": "keys",
+          "value": "O"
+        },
+        {
+          "label": "Marquer le clip",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "X"
+        },
+        {
+          "label": "Effacer entrée/sortie",
+          "icon": "E894",
+          "action": "keys",
+          "value": "Alt+X"
+        },
+        {
+          "label": "Repère",
+          "icon": "E8EC",
+          "action": "keys",
+          "value": "M"
+        }
+      ]
+    },
+    {
+      "label": "Pages",
+      "icon": "E8A9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Média",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Shift+2"
+        },
+        {
+          "label": "Page Cut",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "Shift+3"
+        },
+        {
+          "label": "Page Montage",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "Shift+4"
+        },
+        {
+          "label": "Fusion",
+          "icon": "E945",
+          "action": "keys",
+          "value": "Shift+5"
+        },
+        {
+          "label": "Étalonnage",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Shift+6"
+        },
+        {
+          "label": "Fairlight",
+          "icon": "E767",
+          "action": "keys",
+          "value": "Shift+7"
+        },
+        {
+          "label": "Livraison",
+          "icon": "E898",
+          "action": "keys",
+          "value": "Shift+8"
+        }
+      ]
+    },
+    {
+      "label": "Nœuds",
+      "icon": "E9CE",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Nœud en série",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Alt+S"
+        },
+        {
+          "label": "Nœud parallèle",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Alt+P"
+        },
+        {
+          "label": "Nœud de calque",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Alt+L"
+        },
+        {
+          "label": "Activer / désactiver",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Ctrl+D"
+        },
+        {
+          "label": "Tout l'étalonnage",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Shift+D"
+        }
+      ]
+    },
+    {
+      "label": "Clip",
+      "icon": "E714",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Changer la vitesse",
+          "icon": "E823",
+          "action": "keys",
+          "value": "Ctrl+R"
+        },
+        {
+          "label": "Coller les attributs",
+          "icon": "E77F",
+          "action": "keys",
+          "value": "Alt+V"
+        },
+        {
+          "label": "Retrouver l'image",
+          "icon": "E8B9",
+          "action": "keys",
+          "value": "F"
+        }
+      ]
     }
   ]
 }

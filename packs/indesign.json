@@ -1,28 +1,11 @@
 {
   "name": "InDesign",
+  "app": "InDesign",
   "processes": [
     "InDesign"
   ],
   "color": "#FF5C8A",
   "items": [
-    {
-      "label": "Sélection",
-      "icon": "E8B0",
-      "action": "keys",
-      "value": "V"
-    },
-    {
-      "label": "Texte",
-      "icon": "E8D2",
-      "action": "keys",
-      "value": "T"
-    },
-    {
-      "label": "Importer",
-      "icon": "E8B5",
-      "action": "keys",
-      "value": "Ctrl+D"
-    },
     {
       "label": "Aperçu",
       "icon": "E890",
@@ -30,28 +13,276 @@
       "value": "W"
     },
     {
-      "label": "Vectoriser le texte",
-      "icon": "E70F",
+      "label": "Placer une image",
+      "icon": "E8B9",
       "action": "keys",
-      "value": "Ctrl+Shift+O"
-    },
-    {
-      "label": "Exporter",
-      "icon": "EDE1",
-      "action": "keys",
-      "value": "Ctrl+E"
+      "value": "Ctrl+D"
     },
     {
       "label": "Grouper",
-      "icon": "E71D",
+      "icon": "E8B7",
       "action": "keys",
       "value": "Ctrl+G"
     },
     {
-      "label": "Annuler",
-      "icon": "E7A7",
-      "action": "keys",
-      "value": "Ctrl+Z"
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Sélection",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Sélection directe",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "A"
+        },
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Bloc image",
+          "icon": "E8B9",
+          "action": "keys",
+          "value": "F"
+        },
+        {
+          "label": "Plume",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Outil page",
+          "icon": "E7C3",
+          "action": "keys",
+          "value": "Shift+P"
+        }
+      ]
+    },
+    {
+      "label": "Ajuster l'image",
+      "icon": "E7A8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Remplir le bloc",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+C"
+        },
+        {
+          "label": "Image entière",
+          "icon": "E8B9",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+E"
+        },
+        {
+          "label": "Bloc au contenu",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "Ctrl+Alt+C"
+        },
+        {
+          "label": "Centrer",
+          "icon": "E8E3",
+          "action": "keys",
+          "value": "Ctrl+Shift+E"
+        }
+      ]
+    },
+    {
+      "label": "Texte",
+      "icon": "E8D2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Centrer le texte",
+          "icon": "E8E3",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        },
+        {
+          "label": "Justifier",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+Shift+J"
+        },
+        {
+          "label": "Options du bloc",
+          "icon": "E713",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Caractères masqués",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Ctrl+Alt+I"
+        },
+        {
+          "label": "Vectoriser le texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+O"
+        },
+        {
+          "label": "Rechercher",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+F"
+        }
+      ]
+    },
+    {
+      "label": "Objet",
+      "icon": "E7B8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Dupliquer",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+D"
+        },
+        {
+          "label": "Copies multiples",
+          "icon": "E8EE",
+          "action": "keys",
+          "value": "Ctrl+Alt+U"
+        },
+        {
+          "label": "Coller sur place",
+          "icon": "E718",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+V"
+        },
+        {
+          "label": "Verrouiller",
+          "icon": "E72E",
+          "action": "keys",
+          "value": "Ctrl+L"
+        },
+        {
+          "label": "Dégrouper",
+          "icon": "E8E6",
+          "action": "keys",
+          "value": "Ctrl+Shift+G"
+        }
+      ]
+    },
+    {
+      "label": "Pages",
+      "icon": "E7C3",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Ajouter une page",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+Shift+P"
+        },
+        {
+          "label": "Page suivante",
+          "icon": "E893",
+          "action": "keys",
+          "value": "Shift+PageDown"
+        },
+        {
+          "label": "Page précédente",
+          "icon": "E892",
+          "action": "keys",
+          "value": "Shift+PageUp"
+        },
+        {
+          "label": "Aller à la page",
+          "icon": "E8AD",
+          "action": "keys",
+          "value": "Ctrl+J"
+        }
+      ]
+    },
+    {
+      "label": "Panneaux",
+      "icon": "E8A0",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Pages",
+          "icon": "E7C3",
+          "action": "keys",
+          "value": "F12"
+        },
+        {
+          "label": "Calques",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "F7"
+        },
+        {
+          "label": "Nuancier",
+          "icon": "E790",
+          "action": "keys",
+          "value": "F5"
+        },
+        {
+          "label": "Styles de paragraphe",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "F11"
+        },
+        {
+          "label": "Liens",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+Shift+D"
+        },
+        {
+          "label": "Habillage",
+          "icon": "E8E3",
+          "action": "keys",
+          "value": "Ctrl+Alt+W"
+        }
+      ]
+    },
+    {
+      "label": "Fichier",
+      "icon": "E8A5",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Exporter",
+          "icon": "E898",
+          "action": "keys",
+          "value": "Ctrl+E"
+        },
+        {
+          "label": "Assemblage",
+          "icon": "E7B8",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+P"
+        },
+        {
+          "label": "Format de document",
+          "icon": "E713",
+          "action": "keys",
+          "value": "Ctrl+Alt+P"
+        }
+      ]
     }
   ]
 }

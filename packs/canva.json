@@ -1,34 +1,11 @@
 {
   "name": "Canva",
+  "app": "Canva",
   "processes": [
     "Canva"
   ],
   "color": "#00C4CC",
   "items": [
-    {
-      "label": "Texte",
-      "icon": "E8D2",
-      "action": "keys",
-      "value": "T"
-    },
-    {
-      "label": "Rectangle",
-      "icon": "E739",
-      "action": "keys",
-      "value": "R"
-    },
-    {
-      "label": "Cercle",
-      "icon": "EA3A",
-      "action": "keys",
-      "value": "C"
-    },
-    {
-      "label": "Ligne",
-      "icon": "E738",
-      "action": "keys",
-      "value": "L"
-    },
     {
       "label": "Dupliquer",
       "icon": "E8C8",
@@ -37,21 +14,167 @@
     },
     {
       "label": "Grouper",
-      "icon": "E71D",
+      "icon": "E8B7",
       "action": "keys",
       "value": "Ctrl+G"
     },
     {
       "label": "Dégrouper",
-      "icon": "E71D",
+      "icon": "E8E6",
       "action": "keys",
       "value": "Ctrl+Shift+G"
     },
     {
-      "label": "Annuler",
+      "label": "Défaire",
       "icon": "E7A7",
       "action": "keys",
       "value": "Ctrl+Z"
+    },
+    {
+      "label": "Nouvelle page",
+      "icon": "E7C3",
+      "action": "keys",
+      "value": "Ctrl+Enter"
+    },
+    {
+      "label": "Nouveau commentaire",
+      "icon": "E90A",
+      "action": "keys",
+      "value": "Ctrl+Alt+N"
+    },
+    {
+      "label": "Ajouter",
+      "icon": "E710",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Rectangle",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Cercle",
+          "icon": "EA3A",
+          "action": "keys",
+          "value": "C"
+        },
+        {
+          "label": "Ligne",
+          "icon": "E738",
+          "action": "keys",
+          "value": "L"
+        }
+      ]
+    },
+    {
+      "label": "Texte",
+      "icon": "E8D2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Gras",
+          "icon": "E8DD",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Italique",
+          "icon": "E8DB",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Souligné",
+          "icon": "E8DC",
+          "action": "keys",
+          "value": "Ctrl+U"
+        },
+        {
+          "label": "Majuscules",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+K"
+        },
+        {
+          "label": "Centrer",
+          "icon": "E8E3",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        },
+        {
+          "label": "Liste à puces",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+Shift+8"
+        },
+        {
+          "label": "Copier le style",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Ctrl+Alt+C"
+        },
+        {
+          "label": "Coller le style",
+          "icon": "E77F",
+          "action": "keys",
+          "value": "Ctrl+Alt+V"
+        }
+      ]
+    },
+    {
+      "label": "Disposition",
+      "icon": "F0E2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Aligner les éléments",
+          "icon": "F0E2",
+          "action": "keys",
+          "value": "Alt+Shift+T"
+        },
+        {
+          "label": "Verrouiller",
+          "icon": "E72E",
+          "action": "keys",
+          "value": "Alt+Shift+L"
+        }
+      ]
+    },
+    {
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Zoom avant",
+          "icon": "E8A3",
+          "action": "keys",
+          "value": "Ctrl+Add"
+        },
+        {
+          "label": "Zoom arrière",
+          "icon": "E71E",
+          "action": "keys",
+          "value": "Ctrl+Subtract"
+        },
+        {
+          "label": "Rechercher du texte",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+F"
+        }
+      ]
     }
   ]
 }

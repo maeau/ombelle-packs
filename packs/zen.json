@@ -1,5 +1,6 @@
 {
   "name": "Zen Browser",
+  "app": "Zen Browser",
   "processes": [
     "zen"
   ],
@@ -36,22 +37,138 @@
       "value": "Ctrl+F"
     },
     {
-      "label": "Fenêtre privée",
-      "icon": "E727",
-      "action": "keys",
-      "value": "Ctrl+Shift+P"
+      "label": "Vue partagée",
+      "icon": "E8A9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Côte à côte",
+          "icon": "E8A9",
+          "action": "keys",
+          "value": "Ctrl+Alt+V"
+        },
+        {
+          "label": "L'un sur l'autre",
+          "icon": "E738",
+          "action": "keys",
+          "value": "Ctrl+Alt+H"
+        },
+        {
+          "label": "En grille",
+          "icon": "F0E2",
+          "action": "keys",
+          "value": "Ctrl+Alt+G"
+        },
+        {
+          "label": "Séparer",
+          "icon": "E8E6",
+          "action": "keys",
+          "value": "Ctrl+Alt+U"
+        }
+      ]
     },
     {
-      "label": "Historique",
-      "icon": "E81C",
-      "action": "keys",
-      "value": "Ctrl+H"
+      "label": "Espaces",
+      "icon": "E8B7",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Espace suivant",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "Ctrl+Alt+E"
+        },
+        {
+          "label": "Espace précédent",
+          "icon": "E76B",
+          "action": "keys",
+          "value": "Ctrl+Alt+Q"
+        }
+      ]
     },
     {
-      "label": "Téléchargements",
-      "icon": "E896",
-      "action": "keys",
-      "value": "Ctrl+Shift+Y"
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Mode compact",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "Ctrl+Alt+C"
+        },
+        {
+          "label": "Largeur de la barre",
+          "icon": "E8A0",
+          "action": "keys",
+          "value": "Alt+B"
+        },
+        {
+          "label": "Mode lecture",
+          "icon": "E8A5",
+          "action": "keys",
+          "value": "Ctrl+Alt+R"
+        },
+        {
+          "label": "Plein écran",
+          "icon": "E740",
+          "action": "keys",
+          "value": "F11"
+        }
+      ]
+    },
+    {
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Capture d'écran",
+          "icon": "E722",
+          "action": "keys",
+          "value": "Ctrl+Shift+S"
+        },
+        {
+          "label": "Téléchargements",
+          "icon": "E896",
+          "action": "keys",
+          "value": "Ctrl+Shift+Y"
+        },
+        {
+          "label": "Historique",
+          "icon": "E81C",
+          "action": "keys",
+          "value": "Ctrl+H"
+        },
+        {
+          "label": "Ajouter aux favoris",
+          "icon": "E734",
+          "action": "keys",
+          "value": "Ctrl+D"
+        },
+        {
+          "label": "Extensions",
+          "icon": "E719",
+          "action": "keys",
+          "value": "Ctrl+Shift+A"
+        },
+        {
+          "label": "Fenêtre privée",
+          "icon": "E727",
+          "action": "keys",
+          "value": "Ctrl+Shift+P"
+        },
+        {
+          "label": "Couper le son",
+          "icon": "E74F",
+          "action": "keys",
+          "value": "Ctrl+M"
+        }
+      ]
     }
   ]
 }

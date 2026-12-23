@@ -1,5 +1,6 @@
 {
   "name": "Blender",
+  "app": "Blender",
   "processes": [
     "blender"
   ],
@@ -24,34 +25,288 @@
       "value": "Tab"
     },
     {
-      "label": "Dupliquer",
-      "icon": "E8C8",
-      "action": "keys",
-      "value": "Shift+D"
+      "label": "Transformer",
+      "icon": "E7C2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Déplacer",
+          "icon": "E7C2",
+          "action": "keys",
+          "value": "G"
+        },
+        {
+          "label": "Tourner",
+          "icon": "E7AD",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Mettre à l'échelle",
+          "icon": "E740",
+          "action": "keys",
+          "value": "S"
+        },
+        {
+          "label": "Appliquer",
+          "icon": "E8FB",
+          "action": "keys",
+          "value": "Ctrl+A"
+        },
+        {
+          "label": "Magnétisme",
+          "icon": "E718",
+          "action": "keys",
+          "value": "Shift+Tab"
+        }
+      ]
     },
     {
-      "label": "Vue caméra",
-      "icon": "E722",
-      "action": "keys",
-      "value": "NumPad0"
+      "label": "Modéliser",
+      "icon": "E8B3",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Extruder",
+          "icon": "E74A",
+          "action": "keys",
+          "value": "E"
+        },
+        {
+          "label": "Insérer les faces",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "I"
+        },
+        {
+          "label": "Biseauter",
+          "icon": "E771",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Couper en boucle",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "Ctrl+R"
+        },
+        {
+          "label": "Couteau",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "K"
+        },
+        {
+          "label": "Fusionner",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "M"
+        },
+        {
+          "label": "Remplir",
+          "icon": "E790",
+          "action": "keys",
+          "value": "F"
+        },
+        {
+          "label": "Recalculer les normales",
+          "icon": "E72C",
+          "action": "keys",
+          "value": "Shift+N"
+        }
+      ]
     },
     {
-      "label": "Rendu",
-      "icon": "E768",
-      "action": "keys",
-      "value": "F12"
+      "label": "Sélection",
+      "icon": "E8B3",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Sommets",
+          "icon": "E9CE",
+          "action": "keys",
+          "value": "1"
+        },
+        {
+          "label": "Arêtes",
+          "icon": "E738",
+          "action": "keys",
+          "value": "2"
+        },
+        {
+          "label": "Faces",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "3"
+        },
+        {
+          "label": "Tout sélectionner",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "A"
+        },
+        {
+          "label": "Inverser",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Éléments liés",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+L"
+        }
+      ]
     },
     {
-      "label": "Agrandir zone",
-      "icon": "E740",
-      "action": "keys",
-      "value": "Ctrl+Space"
+      "label": "Vues",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Vue caméra",
+          "icon": "E722",
+          "action": "keys",
+          "value": "NumPad0"
+        },
+        {
+          "label": "Face",
+          "icon": "E77B",
+          "action": "keys",
+          "value": "NumPad1"
+        },
+        {
+          "label": "Côté",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "NumPad3"
+        },
+        {
+          "label": "Dessus",
+          "icon": "E74A",
+          "action": "keys",
+          "value": "NumPad7"
+        },
+        {
+          "label": "Perspective",
+          "icon": "E890",
+          "action": "keys",
+          "value": "NumPad5"
+        },
+        {
+          "label": "Isoler",
+          "icon": "E71E",
+          "action": "keys",
+          "value": "Divide"
+        },
+        {
+          "label": "Agrandir la zone",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+Space"
+        }
+      ]
     },
     {
-      "label": "Enregistrer",
-      "icon": "E74E",
-      "action": "keys",
-      "value": "Ctrl+S"
+      "label": "Visibilité",
+      "icon": "E706",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Mode d'ombrage",
+          "icon": "E706",
+          "action": "keys",
+          "value": "Z"
+        },
+        {
+          "label": "Rayons X",
+          "icon": "E793",
+          "action": "keys",
+          "value": "Alt+Z"
+        },
+        {
+          "label": "Cacher",
+          "icon": "E727",
+          "action": "keys",
+          "value": "H"
+        },
+        {
+          "label": "Tout montrer",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Alt+H"
+        }
+      ]
+    },
+    {
+      "label": "Objet",
+      "icon": "E7B8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Dupliquer",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Shift+D"
+        },
+        {
+          "label": "Joindre",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+J"
+        },
+        {
+          "label": "Parenter",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+P"
+        },
+        {
+          "label": "Ranger en collection",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "M"
+        }
+      ]
+    },
+    {
+      "label": "Animer et rendre",
+      "icon": "E714",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Lire l'animation",
+          "icon": "E768",
+          "action": "keys",
+          "value": "Space"
+        },
+        {
+          "label": "Image clé",
+          "icon": "E823",
+          "action": "keys",
+          "value": "I"
+        },
+        {
+          "label": "Rendu",
+          "icon": "E722",
+          "action": "keys",
+          "value": "F12"
+        },
+        {
+          "label": "Rendre l'animation",
+          "icon": "E714",
+          "action": "keys",
+          "value": "Ctrl+F12"
+        }
+      ]
     }
   ]
 }

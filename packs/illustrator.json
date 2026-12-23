@@ -1,5 +1,6 @@
 {
   "name": "Illustrator",
+  "app": "Illustrator",
   "processes": [
     "illustrator"
   ],
@@ -7,7 +8,7 @@
   "items": [
     {
       "label": "Grouper",
-      "icon": "E71D",
+      "icon": "E8B7",
       "action": "keys",
       "value": "Ctrl+G"
     },
@@ -18,40 +19,302 @@
       "value": "Ctrl+Shift+G"
     },
     {
-      "label": "Vectoriser texte",
-      "icon": "E8D2",
-      "action": "keys",
-      "value": "Ctrl+Shift+O"
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Sélection",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Sélection directe",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "A"
+        },
+        {
+          "label": "Plume",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Concepteur de forme",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "Shift+M"
+        },
+        {
+          "label": "Pipette",
+          "icon": "EF3C",
+          "action": "keys",
+          "value": "I"
+        },
+        {
+          "label": "Dégradé",
+          "icon": "E793",
+          "action": "keys",
+          "value": "G"
+        },
+        {
+          "label": "Plan de travail",
+          "icon": "E7C3",
+          "action": "keys",
+          "value": "Shift+O"
+        }
+      ]
     },
     {
-      "label": "Masque",
-      "icon": "E7B3",
-      "action": "keys",
-      "value": "Ctrl+7"
+      "label": "Objet",
+      "icon": "E7B8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Répéter la transformation",
+          "icon": "E8EE",
+          "action": "keys",
+          "value": "Ctrl+D"
+        },
+        {
+          "label": "Verrouiller",
+          "icon": "E72E",
+          "action": "keys",
+          "value": "Ctrl+2"
+        },
+        {
+          "label": "Tout déverrouiller",
+          "icon": "E785",
+          "action": "keys",
+          "value": "Ctrl+Alt+2"
+        },
+        {
+          "label": "Masquer",
+          "icon": "E727",
+          "action": "keys",
+          "value": "Ctrl+3"
+        },
+        {
+          "label": "Tout afficher",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Ctrl+Alt+3"
+        }
+      ]
     },
     {
-      "label": "Règles",
-      "icon": "ECC6",
-      "action": "keys",
-      "value": "Ctrl+R"
+      "label": "Masques et tracés",
+      "icon": "E9CE",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Masque",
+          "icon": "E727",
+          "action": "keys",
+          "value": "Ctrl+7"
+        },
+        {
+          "label": "Libérer le masque",
+          "icon": "E894",
+          "action": "keys",
+          "value": "Ctrl+Alt+7"
+        },
+        {
+          "label": "Tracé transparent",
+          "icon": "EA3A",
+          "action": "keys",
+          "value": "Ctrl+8"
+        },
+        {
+          "label": "Joindre",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+J"
+        },
+        {
+          "label": "Dégradé de formes",
+          "icon": "E793",
+          "action": "keys",
+          "value": "Ctrl+Alt+B"
+        },
+        {
+          "label": "Vectoriser texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+O"
+        }
+      ]
     },
     {
-      "label": "Premier plan",
-      "icon": "E7A7",
-      "action": "keys",
-      "value": "Ctrl+Shift+Up"
+      "label": "Coller",
+      "icon": "E77F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Devant",
+          "icon": "E74A",
+          "action": "keys",
+          "value": "Ctrl+F"
+        },
+        {
+          "label": "Derrière",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Sur place",
+          "icon": "E718",
+          "action": "keys",
+          "value": "Ctrl+Shift+V"
+        },
+        {
+          "label": "Sur tous les plans",
+          "icon": "E8A9",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+V"
+        }
+      ]
     },
     {
-      "label": "Arrière-plan",
-      "icon": "E7A6",
-      "action": "keys",
-      "value": "Ctrl+Shift+Down"
+      "label": "Couleur",
+      "icon": "E790",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Fond et contour par défaut",
+          "icon": "E771",
+          "action": "keys",
+          "value": "D"
+        },
+        {
+          "label": "Inverser fond/contour",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Shift+X"
+        },
+        {
+          "label": "Contour",
+          "icon": "E738",
+          "action": "keys",
+          "value": "Ctrl+F10"
+        },
+        {
+          "label": "Aspect",
+          "icon": "E771",
+          "action": "keys",
+          "value": "Shift+F6"
+        }
+      ]
     },
     {
-      "label": "Exporter",
-      "icon": "EDE1",
-      "action": "keys",
-      "value": "Ctrl+Alt+E"
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Mode tracés",
+          "icon": "E9CE",
+          "action": "keys",
+          "value": "Ctrl+Y"
+        },
+        {
+          "label": "Ajuster au plan",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+0"
+        },
+        {
+          "label": "Taille réelle",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+1"
+        },
+        {
+          "label": "Règles",
+          "icon": "ECC6",
+          "action": "keys",
+          "value": "Ctrl+R"
+        },
+        {
+          "label": "Repères commentés",
+          "icon": "E945",
+          "action": "keys",
+          "value": "Ctrl+U"
+        },
+        {
+          "label": "Créer des repères",
+          "icon": "ECC6",
+          "action": "keys",
+          "value": "Ctrl+5"
+        }
+      ]
+    },
+    {
+      "label": "Panneaux",
+      "icon": "E8A0",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Calques",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "F7"
+        },
+        {
+          "label": "Alignement",
+          "icon": "E8E3",
+          "action": "keys",
+          "value": "Shift+F7"
+        },
+        {
+          "label": "Pathfinder",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "Ctrl+Shift+F9"
+        }
+      ]
+    },
+    {
+      "label": "Fichier",
+      "icon": "E8A5",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Placer une image",
+          "icon": "E8B9",
+          "action": "keys",
+          "value": "Ctrl+Shift+P"
+        },
+        {
+          "label": "Exporter pour les écrans",
+          "icon": "E898",
+          "action": "keys",
+          "value": "Ctrl+Alt+E"
+        },
+        {
+          "label": "Enregistrer pour le web",
+          "icon": "E774",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+S"
+        }
+      ]
     }
   ]
 }

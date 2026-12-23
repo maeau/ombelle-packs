@@ -1,5 +1,6 @@
 {
   "name": "Obsidian",
+  "app": "Obsidian",
   "processes": [
     "Obsidian"
   ],
@@ -7,7 +8,7 @@
   "items": [
     {
       "label": "Commandes",
-      "icon": "E721",
+      "icon": "E756",
       "action": "keys",
       "value": "Ctrl+P"
     },
@@ -36,22 +37,138 @@
       "value": "Ctrl+E"
     },
     {
-      "label": "Graphe",
+      "label": "Écrire",
+      "icon": "E8D2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Gras",
+          "icon": "E8DD",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Italique",
+          "icon": "E8DB",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Lien",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+K"
+        },
+        {
+          "label": "Case à cocher",
+          "icon": "E73E",
+          "action": "keys",
+          "value": "Ctrl+Enter"
+        },
+        {
+          "label": "Supprimer le paragraphe",
+          "icon": "E74D",
+          "action": "keys",
+          "value": "Ctrl+D"
+        },
+        {
+          "label": "Coller sans format",
+          "icon": "E77F",
+          "action": "keys",
+          "value": "Ctrl+Shift+V"
+        }
+      ]
+    },
+    {
+      "label": "Onglets",
       "icon": "E8A9",
-      "action": "keys",
-      "value": "Ctrl+G"
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Nouvel onglet",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+T"
+        },
+        {
+          "label": "Fermer l'onglet",
+          "icon": "E711",
+          "action": "keys",
+          "value": "Ctrl+W"
+        },
+        {
+          "label": "Rouvrir l'onglet",
+          "icon": "E7A7",
+          "action": "keys",
+          "value": "Ctrl+Shift+T"
+        },
+        {
+          "label": "Onglet suivant",
+          "icon": "E893",
+          "action": "keys",
+          "value": "Ctrl+Tab"
+        }
+      ]
     },
     {
-      "label": "Nouvel onglet",
-      "icon": "E8A0",
-      "action": "keys",
-      "value": "Ctrl+T"
+      "label": "Naviguer",
+      "icon": "E8AD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Note précédente",
+          "icon": "E72B",
+          "action": "keys",
+          "value": "Ctrl+Alt+Left"
+        },
+        {
+          "label": "Note suivante",
+          "icon": "E72A",
+          "action": "keys",
+          "value": "Ctrl+Alt+Right"
+        },
+        {
+          "label": "Suivre le lien",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Alt+Enter"
+        },
+        {
+          "label": "Graphe",
+          "icon": "E9CE",
+          "action": "keys",
+          "value": "Ctrl+G"
+        },
+        {
+          "label": "Paramètres",
+          "icon": "E713",
+          "action": "keys",
+          "value": "Ctrl+OemComma"
+        }
+      ]
     },
     {
-      "label": "Paramètres",
-      "icon": "E713",
-      "action": "keys",
-      "value": "Ctrl+OemComma"
+      "label": "Rechercher",
+      "icon": "E721",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Dans la note",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+F"
+        },
+        {
+          "label": "Remplacer",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Ctrl+H"
+        }
+      ]
     }
   ]
 }

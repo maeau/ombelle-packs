@@ -1,5 +1,6 @@
 {
   "name": "VLC",
+  "app": "VLC",
   "processes": [
     "vlc"
   ],
@@ -18,34 +19,188 @@
       "value": "F"
     },
     {
-      "label": "Avancer",
-      "icon": "EB9D",
-      "action": "keys",
-      "value": "Alt+Right"
-    },
-    {
-      "label": "Sous-titres",
-      "icon": "E7F0",
-      "action": "keys",
-      "value": "V"
-    },
-    {
       "label": "Reculer",
       "icon": "EB9E",
       "action": "keys",
       "value": "Alt+Left"
     },
     {
-      "label": "Piste audio",
-      "icon": "E8D6",
+      "label": "Avancer",
+      "icon": "EB9D",
       "action": "keys",
-      "value": "B"
+      "value": "Alt+Right"
     },
     {
-      "label": "Capture",
-      "icon": "E722",
-      "action": "keys",
-      "value": "Shift+S"
+      "label": "Son",
+      "icon": "E767",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Volume +",
+          "icon": "E995",
+          "action": "keys",
+          "value": "Ctrl+Up"
+        },
+        {
+          "label": "Volume −",
+          "icon": "E993",
+          "action": "keys",
+          "value": "Ctrl+Down"
+        },
+        {
+          "label": "Muet",
+          "icon": "E74F",
+          "action": "keys",
+          "value": "M"
+        },
+        {
+          "label": "Piste audio",
+          "icon": "E8D6",
+          "action": "keys",
+          "value": "B"
+        }
+      ]
+    },
+    {
+      "label": "Sous-titres",
+      "icon": "E8BD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Changer de piste",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Afficher / cacher",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Shift+V"
+        },
+        {
+          "label": "Avancer les sous-titres",
+          "icon": "E892",
+          "action": "keys",
+          "value": "G"
+        },
+        {
+          "label": "Retarder les sous-titres",
+          "icon": "E893",
+          "action": "keys",
+          "value": "H"
+        }
+      ]
+    },
+    {
+      "label": "Image",
+      "icon": "E8B9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Capture",
+          "icon": "E722",
+          "action": "keys",
+          "value": "Shift+S"
+        },
+        {
+          "label": "Format d'image",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "A"
+        },
+        {
+          "label": "Rogner",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "C"
+        },
+        {
+          "label": "Image suivante",
+          "icon": "E893",
+          "action": "keys",
+          "value": "E"
+        }
+      ]
+    },
+    {
+      "label": "Ordre de lecture",
+      "icon": "E8EE",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Suivant",
+          "icon": "E893",
+          "action": "keys",
+          "value": "N"
+        },
+        {
+          "label": "Précédent",
+          "icon": "E892",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Répéter",
+          "icon": "E8EE",
+          "action": "keys",
+          "value": "L"
+        },
+        {
+          "label": "Aléatoire",
+          "icon": "E8B1",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Aller à un moment",
+          "icon": "E823",
+          "action": "keys",
+          "value": "Ctrl+T"
+        }
+      ]
+    },
+    {
+      "label": "Ouvrir",
+      "icon": "E8E5",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Un fichier",
+          "icon": "E8A5",
+          "action": "keys",
+          "value": "Ctrl+O"
+        },
+        {
+          "label": "Un lien",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+N"
+        },
+        {
+          "label": "Liste de lecture",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+L"
+        },
+        {
+          "label": "Effets et filtres",
+          "icon": "E9E9",
+          "action": "keys",
+          "value": "Ctrl+E"
+        },
+        {
+          "label": "Convertir",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Ctrl+R"
+        }
+      ]
     }
   ]
 }

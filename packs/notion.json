@@ -1,5 +1,6 @@
 {
   "name": "Notion",
+  "app": "Notion",
   "processes": [
     "notion"
   ],
@@ -24,28 +25,186 @@
       "value": "Ctrl+Shift+M"
     },
     {
-      "label": "Lien",
-      "icon": "E71B",
-      "action": "keys",
-      "value": "Ctrl+K"
-    },
-    {
-      "label": "Code",
-      "icon": "E943",
-      "action": "keys",
-      "value": "Ctrl+E"
-    },
-    {
       "label": "Dupliquer",
       "icon": "E8C8",
       "action": "keys",
       "value": "Ctrl+D"
     },
     {
-      "label": "Mode sombre",
-      "icon": "E708",
-      "action": "keys",
-      "value": "Ctrl+Shift+L"
+      "label": "Transformer en",
+      "icon": "E8AB",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+0"
+        },
+        {
+          "label": "Titre 1",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+1"
+        },
+        {
+          "label": "Titre 2",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+2"
+        },
+        {
+          "label": "Titre 3",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+3"
+        },
+        {
+          "label": "Case à cocher",
+          "icon": "E73E",
+          "action": "keys",
+          "value": "Ctrl+Shift+4"
+        },
+        {
+          "label": "Liste à puces",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+Shift+5"
+        },
+        {
+          "label": "Liste numérotée",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+Shift+6"
+        },
+        {
+          "label": "Liste dépliante",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Ctrl+Shift+7"
+        },
+        {
+          "label": "Bloc de code",
+          "icon": "E943",
+          "action": "keys",
+          "value": "Ctrl+Shift+8"
+        }
+      ]
+    },
+    {
+      "label": "Mise en forme",
+      "icon": "E8DD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Gras",
+          "icon": "E8DD",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Italique",
+          "icon": "E8DB",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Souligné",
+          "icon": "E8DC",
+          "action": "keys",
+          "value": "Ctrl+U"
+        },
+        {
+          "label": "Barré",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+S"
+        },
+        {
+          "label": "Lien",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+K"
+        },
+        {
+          "label": "Code",
+          "icon": "E943",
+          "action": "keys",
+          "value": "Ctrl+E"
+        },
+        {
+          "label": "Dernière couleur",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Ctrl+Shift+H"
+        }
+      ]
+    },
+    {
+      "label": "Blocs",
+      "icon": "E8FD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Monter",
+          "icon": "E74A",
+          "action": "keys",
+          "value": "Ctrl+Shift+Up"
+        },
+        {
+          "label": "Descendre",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Ctrl+Shift+Down"
+        },
+        {
+          "label": "Tout déplier",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Ctrl+Alt+T"
+        }
+      ]
+    },
+    {
+      "label": "Naviguer",
+      "icon": "E8AD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Nouvel onglet",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+T"
+        },
+        {
+          "label": "Page parente",
+          "icon": "E74A",
+          "action": "keys",
+          "value": "Ctrl+Shift+U"
+        },
+        {
+          "label": "Copier le lien",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+L"
+        },
+        {
+          "label": "Chercher ici",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+F"
+        },
+        {
+          "label": "Mode sombre",
+          "icon": "E708",
+          "action": "keys",
+          "value": "Ctrl+Shift+L"
+        }
+      ]
     }
   ]
 }

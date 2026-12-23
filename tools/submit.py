@@ -119,7 +119,7 @@ if not exists:
         done(False, "The gallery is full right now. Try again later.")
 
 clean = {"name": pack["name"], "processes": pack["processes"], "items": pack.get("items", [])}
-for k in ("mergeWithDefault", "color"):
+for k in ("app", "mergeWithDefault", "color"):
     if k in pack:
         clean[k] = pack[k]
 (root / "packs" / f"{pid}.json").write_text(json.dumps(clean, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

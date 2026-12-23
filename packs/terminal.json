@@ -1,5 +1,6 @@
 {
   "name": "Terminal",
+  "app": "Windows Terminal",
   "processes": [
     "windowsterminal"
   ],
@@ -10,18 +11,6 @@
       "icon": "E710",
       "action": "keys",
       "value": "Ctrl+Shift+T"
-    },
-    {
-      "label": "Diviser",
-      "icon": "E8A9",
-      "action": "keys",
-      "value": "Alt+Shift+D"
-    },
-    {
-      "label": "Fermer le volet",
-      "icon": "E711",
-      "action": "keys",
-      "value": "Ctrl+Shift+W"
     },
     {
       "label": "Rechercher",
@@ -40,6 +29,152 @@
       "icon": "E740",
       "action": "keys",
       "value": "F11"
+    },
+    {
+      "label": "Volets",
+      "icon": "F0E2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Diviser",
+          "icon": "E8A9",
+          "action": "keys",
+          "value": "Alt+Shift+D"
+        },
+        {
+          "label": "Fermer le volet",
+          "icon": "E711",
+          "action": "keys",
+          "value": "Ctrl+Shift+W"
+        },
+        {
+          "label": "Volet de gauche",
+          "icon": "E76B",
+          "action": "keys",
+          "value": "Alt+Left"
+        },
+        {
+          "label": "Volet de droite",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "Alt+Right"
+        },
+        {
+          "label": "Volet du haut",
+          "icon": "E70E",
+          "action": "keys",
+          "value": "Alt+Up"
+        },
+        {
+          "label": "Volet du bas",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Alt+Down"
+        }
+      ]
+    },
+    {
+      "label": "Onglets",
+      "icon": "E8A9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Onglet suivant",
+          "icon": "E893",
+          "action": "keys",
+          "value": "Ctrl+Tab"
+        },
+        {
+          "label": "Onglet précédent",
+          "icon": "E892",
+          "action": "keys",
+          "value": "Ctrl+Shift+Tab"
+        },
+        {
+          "label": "Dupliquer l'onglet",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+Shift+D"
+        },
+        {
+          "label": "Choisir un profil",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Ctrl+Shift+Space"
+        }
+      ]
+    },
+    {
+      "label": "Texte",
+      "icon": "E8D2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Copier",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        },
+        {
+          "label": "Coller",
+          "icon": "E77F",
+          "action": "keys",
+          "value": "Ctrl+Shift+V"
+        },
+        {
+          "label": "Mode sélection",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "Ctrl+Shift+M"
+        },
+        {
+          "label": "Tout en haut",
+          "icon": "E70E",
+          "action": "keys",
+          "value": "Ctrl+Shift+Home"
+        },
+        {
+          "label": "Tout en bas",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Ctrl+Shift+End"
+        }
+      ]
+    },
+    {
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Texte plus grand",
+          "icon": "E8A3",
+          "action": "keys",
+          "value": "Ctrl+Add"
+        },
+        {
+          "label": "Texte plus petit",
+          "icon": "E71E",
+          "action": "keys",
+          "value": "Ctrl+Subtract"
+        },
+        {
+          "label": "Taille normale",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+0"
+        },
+        {
+          "label": "Paramètres",
+          "icon": "E713",
+          "action": "keys",
+          "value": "Ctrl+OemComma"
+        }
+      ]
     }
   ]
 }

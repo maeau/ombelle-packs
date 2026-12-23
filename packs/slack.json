@@ -1,5 +1,6 @@
 {
   "name": "Slack",
+  "app": "Slack",
   "processes": [
     "slack"
   ],
@@ -10,6 +11,12 @@
       "icon": "E721",
       "action": "keys",
       "value": "Ctrl+K"
+    },
+    {
+      "label": "Nouveau message",
+      "icon": "E70F",
+      "action": "keys",
+      "value": "Ctrl+N"
     },
     {
       "label": "Non lus",
@@ -24,28 +31,170 @@
       "value": "Ctrl+Shift+T"
     },
     {
-      "label": "Nouveau message",
-      "icon": "E70F",
-      "action": "keys",
-      "value": "Ctrl+N"
+      "label": "Huddle",
+      "icon": "E720",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Rejoindre / quitter",
+          "icon": "E717",
+          "action": "keys",
+          "value": "Ctrl+Shift+H"
+        },
+        {
+          "label": "Micro",
+          "icon": "E720",
+          "action": "keys",
+          "value": "Ctrl+Shift+Space"
+        }
+      ]
+    },
+    {
+      "label": "Écrire",
+      "icon": "E8D2",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Gras",
+          "icon": "E8DD",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Italique",
+          "icon": "E8DB",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Barré",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Shift+X"
+        },
+        {
+          "label": "Lien",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+Shift+U"
+        },
+        {
+          "label": "Citation",
+          "icon": "E8BD",
+          "action": "keys",
+          "value": "Ctrl+Shift+9"
+        },
+        {
+          "label": "Liste à puces",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+Shift+8"
+        },
+        {
+          "label": "Code",
+          "icon": "E943",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        },
+        {
+          "label": "Bloc de code",
+          "icon": "E943",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+C"
+        }
+      ]
+    },
+    {
+      "label": "Naviguer",
+      "icon": "E8AD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Non lu suivant",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Alt+Shift+Down"
+        },
+        {
+          "label": "Messages privés",
+          "icon": "E8BD",
+          "action": "keys",
+          "value": "Ctrl+Shift+2"
+        },
+        {
+          "label": "Activité",
+          "icon": "E81C",
+          "action": "keys",
+          "value": "Ctrl+Shift+M"
+        },
+        {
+          "label": "Canaux",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+Shift+L"
+        },
+        {
+          "label": "Précédent",
+          "icon": "E72B",
+          "action": "keys",
+          "value": "Alt+Left"
+        },
+        {
+          "label": "Chercher ici",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+F"
+        }
+      ]
+    },
+    {
+      "label": "Fichiers",
+      "icon": "E8A5",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Envoyer fichier",
+          "icon": "E898",
+          "action": "keys",
+          "value": "Ctrl+O"
+        },
+        {
+          "label": "Téléchargements",
+          "icon": "E896",
+          "action": "keys",
+          "value": "Ctrl+Shift+J"
+        },
+        {
+          "label": "Nouveau canevas",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+Shift+N"
+        }
+      ]
     },
     {
       "label": "Statut",
       "icon": "E77B",
-      "action": "keys",
-      "value": "Ctrl+Shift+Y"
-    },
-    {
-      "label": "Huddle",
-      "icon": "E720",
-      "action": "keys",
-      "value": "Ctrl+Shift+Space"
-    },
-    {
-      "label": "Tout lu",
-      "icon": "E8FB",
-      "action": "keys",
-      "value": "Shift+Escape"
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Modifier le statut",
+          "icon": "E76E",
+          "action": "keys",
+          "value": "Ctrl+Shift+Y"
+        },
+        {
+          "label": "Tout lu",
+          "icon": "E8FB",
+          "action": "keys",
+          "value": "Shift+Escape"
+        }
+      ]
     }
   ]
 }
