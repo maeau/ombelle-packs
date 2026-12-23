@@ -1,15 +1,16 @@
 {
   "name": "Photoshop",
+  "app": "Photoshop",
   "processes": [
     "photoshop"
   ],
   "color": "#31A8FF",
   "items": [
     {
-      "label": "Nouveau calque",
-      "icon": "E710",
+      "label": "Transformer",
+      "icon": "E7C2",
       "action": "keys",
-      "value": "Ctrl+Shift+N"
+      "value": "Ctrl+T"
     },
     {
       "label": "Dupliquer",
@@ -18,40 +19,312 @@
       "value": "Ctrl+J"
     },
     {
-      "label": "Transformer",
-      "icon": "E7AD",
-      "action": "keys",
-      "value": "Ctrl+T"
-    },
-    {
       "label": "Désélectionner",
       "icon": "E8E6",
       "action": "keys",
       "value": "Ctrl+D"
     },
     {
-      "label": "Inverser sél.",
-      "icon": "E8AB",
-      "action": "keys",
-      "value": "Ctrl+Shift+I"
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Déplacer",
+          "icon": "E7C2",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Pinceau",
+          "icon": "E790",
+          "action": "keys",
+          "value": "B"
+        },
+        {
+          "label": "Gomme",
+          "icon": "E75C",
+          "action": "keys",
+          "value": "E"
+        },
+        {
+          "label": "Tampon",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "S"
+        },
+        {
+          "label": "Correcteur",
+          "icon": "E945",
+          "action": "keys",
+          "value": "J"
+        },
+        {
+          "label": "Plume",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Recadrer",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "C"
+        },
+        {
+          "label": "Pipette",
+          "icon": "EF3C",
+          "action": "keys",
+          "value": "I"
+        }
+      ]
     },
     {
-      "label": "Fusionner",
-      "icon": "E71D",
-      "action": "keys",
-      "value": "Ctrl+E"
+      "label": "Calques",
+      "icon": "E8B7",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Nouveau calque",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+Shift+N"
+        },
+        {
+          "label": "Grouper",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+G"
+        },
+        {
+          "label": "Masque d'écrêtage",
+          "icon": "E727",
+          "action": "keys",
+          "value": "Ctrl+Alt+G"
+        },
+        {
+          "label": "Fusionner",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+E"
+        },
+        {
+          "label": "Tout fusionner en copie",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+E"
+        }
+      ]
     },
     {
-      "label": "Taille image",
-      "icon": "E740",
-      "action": "keys",
-      "value": "Ctrl+Alt+I"
+      "label": "Sélection",
+      "icon": "E8B3",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Sélection rapide",
+          "icon": "E945",
+          "action": "keys",
+          "value": "W"
+        },
+        {
+          "label": "Lasso",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "L"
+        },
+        {
+          "label": "Inverser sél.",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Ctrl+Shift+I"
+        },
+        {
+          "label": "Sélectionner et masquer",
+          "icon": "E727",
+          "action": "keys",
+          "value": "Ctrl+Alt+R"
+        },
+        {
+          "label": "Contour progressif",
+          "icon": "E793",
+          "action": "keys",
+          "value": "Shift+F6"
+        },
+        {
+          "label": "Masque rapide",
+          "icon": "E727",
+          "action": "keys",
+          "value": "Q"
+        }
+      ]
     },
     {
-      "label": "Exporter",
-      "icon": "EDE1",
-      "action": "keys",
-      "value": "Ctrl+Alt+Shift+W"
+      "label": "Réglages photo",
+      "icon": "E9E9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Niveaux",
+          "icon": "E9D2",
+          "action": "keys",
+          "value": "Ctrl+L"
+        },
+        {
+          "label": "Courbes",
+          "icon": "E9D9",
+          "action": "keys",
+          "value": "Ctrl+M"
+        },
+        {
+          "label": "Teinte / saturation",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Ctrl+U"
+        },
+        {
+          "label": "Balance des couleurs",
+          "icon": "E706",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Noir et blanc",
+          "icon": "E793",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+B"
+        },
+        {
+          "label": "Négatif",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Tonalité auto",
+          "icon": "E945",
+          "action": "keys",
+          "value": "Ctrl+Shift+L"
+        },
+        {
+          "label": "Couleurs par défaut",
+          "icon": "E793",
+          "action": "keys",
+          "value": "D"
+        },
+        {
+          "label": "Permuter les couleurs",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "X"
+        }
+      ]
+    },
+    {
+      "label": "Filtres",
+      "icon": "E71C",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Camera Raw",
+          "icon": "E722",
+          "action": "keys",
+          "value": "Ctrl+Shift+A"
+        },
+        {
+          "label": "Fluidité",
+          "icon": "E771",
+          "action": "keys",
+          "value": "Ctrl+Shift+X"
+        },
+        {
+          "label": "Remplir",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Shift+F5"
+        },
+        {
+          "label": "Répéter le filtre",
+          "icon": "E8EE",
+          "action": "keys",
+          "value": "Ctrl+Alt+F"
+        }
+      ]
+    },
+    {
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Ajuster à l'écran",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+0"
+        },
+        {
+          "label": "Taille réelle",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+1"
+        },
+        {
+          "label": "Règles",
+          "icon": "ECC6",
+          "action": "keys",
+          "value": "Ctrl+R"
+        },
+        {
+          "label": "Cacher les panneaux",
+          "icon": "E8A0",
+          "action": "keys",
+          "value": "Tab"
+        }
+      ]
+    },
+    {
+      "label": "Fichier",
+      "icon": "E8A5",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Taille image",
+          "icon": "E9A6",
+          "action": "keys",
+          "value": "Ctrl+Alt+I"
+        },
+        {
+          "label": "Taille de la zone",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "Ctrl+Alt+C"
+        },
+        {
+          "label": "Exporter",
+          "icon": "E898",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+W"
+        },
+        {
+          "label": "Enregistrer pour le web",
+          "icon": "E774",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+S"
+        }
+      ]
     }
   ]
 }

@@ -1,10 +1,17 @@
 {
   "name": "Premiere Pro",
+  "app": "Premiere Pro",
   "processes": [
     "adobe premiere pro"
   ],
   "color": "#9999FF",
   "items": [
+    {
+      "label": "Lecture",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
     {
       "label": "Couper",
       "icon": "E8C6",
@@ -18,34 +25,238 @@
       "value": "Shift+Delete"
     },
     {
-      "label": "Lecture",
-      "icon": "E768",
+      "label": "Magnétisme",
+      "icon": "E718",
       "action": "keys",
-      "value": "Space"
+      "value": "S"
     },
     {
-      "label": "Repère",
-      "icon": "E7C1",
-      "action": "keys",
-      "value": "M"
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Sélection",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Cutter",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "C"
+        },
+        {
+          "label": "Propagation",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "B"
+        },
+        {
+          "label": "Modification compensée",
+          "icon": "E7C2",
+          "action": "keys",
+          "value": "N"
+        },
+        {
+          "label": "Étirer la durée",
+          "icon": "E823",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Déplacer dessous",
+          "icon": "E8AB",
+          "action": "keys",
+          "value": "Y"
+        },
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "T"
+        }
+      ]
     },
     {
-      "label": "Image source",
-      "icon": "E8B9",
-      "action": "keys",
-      "value": "F"
+      "label": "Raccorder",
+      "icon": "E7A8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Couper le début",
+          "icon": "E892",
+          "action": "keys",
+          "value": "Q"
+        },
+        {
+          "label": "Couper la fin",
+          "icon": "E893",
+          "action": "keys",
+          "value": "W"
+        },
+        {
+          "label": "Couper toutes les pistes",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "Ctrl+Shift+K"
+        },
+        {
+          "label": "Étendre le montage",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "E"
+        }
+      ]
     },
     {
-      "label": "Exporter",
-      "icon": "EDE1",
-      "action": "keys",
-      "value": "Ctrl+M"
+      "label": "Marquer",
+      "icon": "E8EC",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Point d'entrée",
+          "icon": "E892",
+          "action": "keys",
+          "value": "I"
+        },
+        {
+          "label": "Point de sortie",
+          "icon": "E893",
+          "action": "keys",
+          "value": "O"
+        },
+        {
+          "label": "Marquer le clip",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "X"
+        },
+        {
+          "label": "Effacer entrée/sortie",
+          "icon": "E894",
+          "action": "keys",
+          "value": "Ctrl+Shift+X"
+        },
+        {
+          "label": "Repère",
+          "icon": "E8EC",
+          "action": "keys",
+          "value": "M"
+        },
+        {
+          "label": "Repère suivant",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "Shift+M"
+        }
+      ]
     },
     {
-      "label": "Annuler",
-      "icon": "E7A7",
-      "action": "keys",
-      "value": "Ctrl+Z"
+      "label": "Clip",
+      "icon": "E714",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Vitesse / durée",
+          "icon": "E823",
+          "action": "keys",
+          "value": "Ctrl+R"
+        },
+        {
+          "label": "Gain audio",
+          "icon": "E767",
+          "action": "keys",
+          "value": "G"
+        },
+        {
+          "label": "Activer / désactiver",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Shift+E"
+        },
+        {
+          "label": "Lier / délier",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Ctrl+L"
+        },
+        {
+          "label": "Grouper",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+G"
+        },
+        {
+          "label": "Coller les attributs",
+          "icon": "E77F",
+          "action": "keys",
+          "value": "Ctrl+Alt+V"
+        },
+        {
+          "label": "Image source",
+          "icon": "E8B9",
+          "action": "keys",
+          "value": "F"
+        }
+      ]
+    },
+    {
+      "label": "Transitions",
+      "icon": "E8AB",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Transition vidéo",
+          "icon": "E714",
+          "action": "keys",
+          "value": "Ctrl+D"
+        },
+        {
+          "label": "Transition audio",
+          "icon": "E767",
+          "action": "keys",
+          "value": "Ctrl+Shift+D"
+        }
+      ]
+    },
+    {
+      "label": "Fichier",
+      "icon": "E8A5",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Importer",
+          "icon": "E896",
+          "action": "keys",
+          "value": "Ctrl+I"
+        },
+        {
+          "label": "Nouvelle séquence",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+N"
+        },
+        {
+          "label": "Exporter",
+          "icon": "E898",
+          "action": "keys",
+          "value": "Ctrl+M"
+        },
+        {
+          "label": "Rendre l'aperçu",
+          "icon": "E768",
+          "action": "keys",
+          "value": "Enter"
+        }
+      ]
     }
   ]
 }

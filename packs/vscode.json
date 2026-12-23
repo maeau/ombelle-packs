@@ -1,5 +1,6 @@
 {
   "name": "VS Code",
+  "app": "VS Code",
   "processes": [
     "code",
     "cursor",
@@ -27,33 +28,229 @@
     },
     {
       "label": "Formater",
-      "icon": "E8D2",
+      "icon": "E8E3",
       "action": "keys",
       "value": "Shift+Alt+F"
-    },
-    {
-      "label": "Définition",
-      "icon": "E8AD",
-      "action": "keys",
-      "value": "F12"
-    },
-    {
-      "label": "Renommer",
-      "icon": "E8AC",
-      "action": "keys",
-      "value": "F2"
-    },
-    {
-      "label": "Barre latérale",
-      "icon": "E700",
-      "action": "keys",
-      "value": "Ctrl+B"
     },
     {
       "label": "Tout enregistrer",
       "icon": "E74E",
       "action": "keys",
       "value": "Ctrl+K, S"
+    },
+    {
+      "label": "Aller à…",
+      "icon": "E8AD",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Définition",
+          "icon": "E8AD",
+          "action": "keys",
+          "value": "F12"
+        },
+        {
+          "label": "Références",
+          "icon": "E71B",
+          "action": "keys",
+          "value": "Shift+F12"
+        },
+        {
+          "label": "Aperçu de la définition",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Alt+F12"
+        },
+        {
+          "label": "Symbole",
+          "icon": "E943",
+          "action": "keys",
+          "value": "Ctrl+Shift+O"
+        },
+        {
+          "label": "Ligne",
+          "icon": "E8FD",
+          "action": "keys",
+          "value": "Ctrl+G"
+        },
+        {
+          "label": "Précédent",
+          "icon": "E72B",
+          "action": "keys",
+          "value": "Alt+Left"
+        }
+      ]
+    },
+    {
+      "label": "Modifier",
+      "icon": "E70F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Renommer",
+          "icon": "E8AC",
+          "action": "keys",
+          "value": "F2"
+        },
+        {
+          "label": "Correction rapide",
+          "icon": "E945",
+          "action": "keys",
+          "value": "Ctrl+OemPeriod"
+        },
+        {
+          "label": "Commenter le bloc",
+          "icon": "E90A",
+          "action": "keys",
+          "value": "Shift+Alt+A"
+        },
+        {
+          "label": "Occurrence suivante",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "Ctrl+D"
+        },
+        {
+          "label": "Toutes les occurrences",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "Ctrl+Shift+L"
+        },
+        {
+          "label": "Dupliquer la ligne",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Shift+Alt+Down"
+        },
+        {
+          "label": "Supprimer la ligne",
+          "icon": "E74D",
+          "action": "keys",
+          "value": "Ctrl+Shift+K"
+        }
+      ]
+    },
+    {
+      "label": "Déboguer",
+      "icon": "EBE8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Démarrer",
+          "icon": "E768",
+          "action": "keys",
+          "value": "F5"
+        },
+        {
+          "label": "Sans débogage",
+          "icon": "E893",
+          "action": "keys",
+          "value": "Ctrl+F5"
+        },
+        {
+          "label": "Point d'arrêt",
+          "icon": "E7C8",
+          "action": "keys",
+          "value": "F9"
+        },
+        {
+          "label": "Pas à pas",
+          "icon": "E893",
+          "action": "keys",
+          "value": "F10"
+        },
+        {
+          "label": "Entrer dedans",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "F11"
+        },
+        {
+          "label": "Arrêter",
+          "icon": "E71A",
+          "action": "keys",
+          "value": "Shift+F5"
+        }
+      ]
+    },
+    {
+      "label": "Panneaux",
+      "icon": "E8A0",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Barre latérale",
+          "icon": "E700",
+          "action": "keys",
+          "value": "Ctrl+B"
+        },
+        {
+          "label": "Explorateur",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+Shift+E"
+        },
+        {
+          "label": "Git",
+          "icon": "E9CE",
+          "action": "keys",
+          "value": "Ctrl+Shift+G"
+        },
+        {
+          "label": "Extensions",
+          "icon": "E719",
+          "action": "keys",
+          "value": "Ctrl+Shift+X"
+        },
+        {
+          "label": "Problèmes",
+          "icon": "E783",
+          "action": "keys",
+          "value": "Ctrl+Shift+M"
+        },
+        {
+          "label": "Terminal",
+          "icon": "E756",
+          "action": "keys",
+          "value": "Ctrl+J"
+        }
+      ]
+    },
+    {
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Mode zen",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+K, Z"
+        },
+        {
+          "label": "Aperçu Markdown",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Ctrl+Shift+V"
+        },
+        {
+          "label": "Tout replier",
+          "icon": "E70E",
+          "action": "keys",
+          "value": "Ctrl+K, Ctrl+0"
+        },
+        {
+          "label": "Rouvrir l'onglet",
+          "icon": "E7A7",
+          "action": "keys",
+          "value": "Ctrl+Shift+T"
+        }
+      ]
     }
   ]
 }

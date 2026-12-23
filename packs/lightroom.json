@@ -1,5 +1,6 @@
 {
   "name": "Lightroom Classic",
+  "app": "Lightroom Classic",
   "processes": [
     "Lightroom"
   ],
@@ -12,34 +13,10 @@
       "value": "G"
     },
     {
-      "label": "Loupe",
-      "icon": "E71E",
-      "action": "keys",
-      "value": "E"
-    },
-    {
       "label": "Développement",
-      "icon": "E790",
+      "icon": "E706",
       "action": "keys",
       "value": "D"
-    },
-    {
-      "label": "Recadrer",
-      "icon": "E7A8",
-      "action": "keys",
-      "value": "R"
-    },
-    {
-      "label": "Retenir",
-      "icon": "E73E",
-      "action": "keys",
-      "value": "P"
-    },
-    {
-      "label": "Rejeter",
-      "icon": "E711",
-      "action": "keys",
-      "value": "X"
     },
     {
       "label": "Avant / après",
@@ -49,9 +26,279 @@
     },
     {
       "label": "Exporter",
-      "icon": "EDE1",
+      "icon": "E898",
       "action": "keys",
       "value": "Ctrl+Shift+E"
+    },
+    {
+      "label": "Trier",
+      "icon": "E71C",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Retenir",
+          "icon": "E7C1",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Rejeter",
+          "icon": "E711",
+          "action": "keys",
+          "value": "X"
+        },
+        {
+          "label": "Retirer le drapeau",
+          "icon": "E894",
+          "action": "keys",
+          "value": "U"
+        },
+        {
+          "label": "Collection rapide",
+          "icon": "E710",
+          "action": "keys",
+          "value": "B"
+        },
+        {
+          "label": "Supprimer les rejetées",
+          "icon": "E74D",
+          "action": "keys",
+          "value": "Ctrl+Back"
+        }
+      ]
+    },
+    {
+      "label": "Étoiles",
+      "icon": "E734",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "1 étoile",
+          "icon": "E734",
+          "action": "keys",
+          "value": "1"
+        },
+        {
+          "label": "2 étoiles",
+          "icon": "E734",
+          "action": "keys",
+          "value": "2"
+        },
+        {
+          "label": "3 étoiles",
+          "icon": "E734",
+          "action": "keys",
+          "value": "3"
+        },
+        {
+          "label": "4 étoiles",
+          "icon": "E734",
+          "action": "keys",
+          "value": "4"
+        },
+        {
+          "label": "5 étoiles",
+          "icon": "E734",
+          "action": "keys",
+          "value": "5"
+        },
+        {
+          "label": "Sans étoile",
+          "icon": "E894",
+          "action": "keys",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "label": "Réglages photo",
+      "icon": "E9E9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Tonalité auto",
+          "icon": "E945",
+          "action": "keys",
+          "value": "Ctrl+U"
+        },
+        {
+          "label": "Balance des blancs auto",
+          "icon": "E706",
+          "action": "keys",
+          "value": "Ctrl+Shift+U"
+        },
+        {
+          "label": "Noir et blanc",
+          "icon": "E793",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Copier les réglages",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        },
+        {
+          "label": "Coller les réglages",
+          "icon": "E77F",
+          "action": "keys",
+          "value": "Ctrl+Shift+V"
+        },
+        {
+          "label": "Synchroniser",
+          "icon": "E895",
+          "action": "keys",
+          "value": "Ctrl+Shift+S"
+        },
+        {
+          "label": "Réinitialiser",
+          "icon": "E7A7",
+          "action": "keys",
+          "value": "Ctrl+Shift+R"
+        }
+      ]
+    },
+    {
+      "label": "Retoucher",
+      "icon": "E790",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Recadrer",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Pinceau",
+          "icon": "E790",
+          "action": "keys",
+          "value": "K"
+        },
+        {
+          "label": "Dégradé linéaire",
+          "icon": "E793",
+          "action": "keys",
+          "value": "M"
+        },
+        {
+          "label": "Dégradé radial",
+          "icon": "EA3A",
+          "action": "keys",
+          "value": "Shift+M"
+        },
+        {
+          "label": "Correction",
+          "icon": "E945",
+          "action": "keys",
+          "value": "Q"
+        },
+        {
+          "label": "Voir le masque",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "O"
+        }
+      ]
+    },
+    {
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Vue Loupe",
+          "icon": "E721",
+          "action": "keys",
+          "value": "E"
+        },
+        {
+          "label": "Comparer",
+          "icon": "E8A9",
+          "action": "keys",
+          "value": "C"
+        },
+        {
+          "label": "Ensemble",
+          "icon": "F0E2",
+          "action": "keys",
+          "value": "N"
+        },
+        {
+          "label": "Zoom",
+          "icon": "E8A3",
+          "action": "keys",
+          "value": "Z"
+        },
+        {
+          "label": "Plein écran",
+          "icon": "E740",
+          "action": "keys",
+          "value": "F"
+        },
+        {
+          "label": "Lumières tamisées",
+          "icon": "E708",
+          "action": "keys",
+          "value": "L"
+        },
+        {
+          "label": "Écrêtage",
+          "icon": "E9D9",
+          "action": "keys",
+          "value": "J"
+        }
+      ]
+    },
+    {
+      "label": "Photo",
+      "icon": "E8B9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Modifier dans Photoshop",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "Ctrl+E"
+        },
+        {
+          "label": "Fusion HDR",
+          "icon": "E706",
+          "action": "keys",
+          "value": "Ctrl+H"
+        },
+        {
+          "label": "Panorama",
+          "icon": "E91B",
+          "action": "keys",
+          "value": "Ctrl+M"
+        },
+        {
+          "label": "Mots-clés",
+          "icon": "E8EC",
+          "action": "keys",
+          "value": "Ctrl+K"
+        },
+        {
+          "label": "Renommer",
+          "icon": "E8AC",
+          "action": "keys",
+          "value": "F2"
+        },
+        {
+          "label": "Importer",
+          "icon": "E896",
+          "action": "keys",
+          "value": "Ctrl+Shift+I"
+        }
+      ]
     }
   ]
 }

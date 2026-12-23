@@ -54,6 +54,7 @@ for f in sorted((root / "packs").glob("*.json")):
         "description": m.get("description", ""),
         **({"descriptionFr": m["descriptionFr"]} if "descriptionFr" in m else {}),
         "processes": pack.get("processes", []),
+        **({"app": pack["app"]} if "app" in pack else {}),
         "file": f"packs/{f.name}",
         "sha256": hashlib.sha256(data).hexdigest(),
         "cells": len(pack.get("items", [])),

@@ -1,57 +1,274 @@
 {
   "name": "Figma",
+  "app": "Figma",
   "processes": [
     "figma"
   ],
   "color": "#A259FF",
   "items": [
     {
-      "label": "Grouper",
-      "icon": "E71D",
-      "action": "keys",
-      "value": "Ctrl+G"
-    },
-    {
-      "label": "Frame",
-      "icon": "E7AD",
-      "action": "keys",
-      "value": "Ctrl+Alt+G"
-    },
-    {
-      "label": "Composant",
-      "icon": "ECAA",
-      "action": "keys",
-      "value": "Ctrl+Alt+K"
-    },
-    {
       "label": "Auto layout",
-      "icon": "E8A9",
+      "icon": "F0E2",
       "action": "keys",
       "value": "Shift+A"
     },
     {
-      "label": "Dupliquer",
-      "icon": "E8C8",
+      "label": "Composant",
+      "icon": "E943",
       "action": "keys",
-      "value": "Ctrl+D"
-    },
-    {
-      "label": "Masque",
-      "icon": "E7B3",
-      "action": "keys",
-      "value": "Ctrl+Alt+M"
-    },
-    {
-      "label": "Exporter",
-      "icon": "EDE1",
-      "action": "keys",
-      "value": "Ctrl+Shift+E"
+      "value": "Ctrl+Alt+K"
     },
     {
       "label": "Actions",
       "icon": "E721",
       "action": "keys",
       "value": "Ctrl+P"
+    },
+    {
+      "label": "Exporter",
+      "icon": "E898",
+      "action": "keys",
+      "value": "Ctrl+Shift+E"
+    },
+    {
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Déplacer",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Frame",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "F"
+        },
+        {
+          "label": "Rectangle",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Ellipse",
+          "icon": "EA3A",
+          "action": "keys",
+          "value": "O"
+        },
+        {
+          "label": "Plume",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Pipette",
+          "icon": "EF3C",
+          "action": "keys",
+          "value": "I"
+        },
+        {
+          "label": "Commentaire",
+          "icon": "E90A",
+          "action": "keys",
+          "value": "C"
+        }
+      ]
+    },
+    {
+      "label": "Calques",
+      "icon": "E8B7",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Dupliquer",
+          "icon": "E8C8",
+          "action": "keys",
+          "value": "Ctrl+D"
+        },
+        {
+          "label": "Grouper",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+G"
+        },
+        {
+          "label": "Dégrouper",
+          "icon": "E8E6",
+          "action": "keys",
+          "value": "Ctrl+Delete"
+        },
+        {
+          "label": "Encadrer la sélection",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "Ctrl+Alt+G"
+        },
+        {
+          "label": "Masque",
+          "icon": "E727",
+          "action": "keys",
+          "value": "Ctrl+Alt+M"
+        },
+        {
+          "label": "Masquer",
+          "icon": "E7B3",
+          "action": "keys",
+          "value": "Ctrl+Shift+H"
+        },
+        {
+          "label": "Verrouiller",
+          "icon": "E72E",
+          "action": "keys",
+          "value": "Ctrl+Shift+L"
+        }
+      ]
+    },
+    {
+      "label": "Aligner",
+      "icon": "E8E3",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "À gauche",
+          "icon": "E76B",
+          "action": "keys",
+          "value": "Alt+A"
+        },
+        {
+          "label": "Au centre",
+          "icon": "E8E3",
+          "action": "keys",
+          "value": "Alt+H"
+        },
+        {
+          "label": "À droite",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "Alt+D"
+        },
+        {
+          "label": "En haut",
+          "icon": "E70E",
+          "action": "keys",
+          "value": "Alt+W"
+        },
+        {
+          "label": "Au milieu",
+          "icon": "E738",
+          "action": "keys",
+          "value": "Alt+V"
+        },
+        {
+          "label": "En bas",
+          "icon": "E70D",
+          "action": "keys",
+          "value": "Alt+S"
+        },
+        {
+          "label": "Ranger",
+          "icon": "F0E2",
+          "action": "keys",
+          "value": "Ctrl+Alt+T"
+        }
+      ]
+    },
+    {
+      "label": "Composants",
+      "icon": "E943",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Insérer une instance",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Shift+I"
+        },
+        {
+          "label": "Détacher",
+          "icon": "E8E6",
+          "action": "keys",
+          "value": "Ctrl+Alt+B"
+        }
+      ]
+    },
+    {
+      "label": "Copier",
+      "icon": "E8C8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Copier le style",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Ctrl+Alt+C"
+        },
+        {
+          "label": "Coller le style",
+          "icon": "E77F",
+          "action": "keys",
+          "value": "Ctrl+Alt+V"
+        },
+        {
+          "label": "Copier en PNG",
+          "icon": "E8B9",
+          "action": "keys",
+          "value": "Ctrl+Shift+C"
+        },
+        {
+          "label": "Aplatir",
+          "icon": "E8B7",
+          "action": "keys",
+          "value": "Ctrl+E"
+        }
+      ]
+    },
+    {
+      "label": "Affichage",
+      "icon": "E890",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Tout cadrer",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Shift+1"
+        },
+        {
+          "label": "Voir la sélection",
+          "icon": "E8B3",
+          "action": "keys",
+          "value": "Shift+2"
+        },
+        {
+          "label": "Règles",
+          "icon": "ECC6",
+          "action": "keys",
+          "value": "Shift+R"
+        },
+        {
+          "label": "Taille réelle",
+          "icon": "E721",
+          "action": "keys",
+          "value": "Ctrl+0"
+        }
+      ]
     }
   ]
 }

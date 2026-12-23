@@ -22,7 +22,7 @@ COLOR = re.compile(r"#[0-9A-Fa-f]{6}")
 KEY = re.compile(r"[a-z][a-z0-9]{0,24}|[0-9]")
 # Invisible or text-direction characters: they can disguise a name, or submit a typed line.
 HIDDEN = re.compile("[\\x00-\\x1f\\x7f-\\x9f\\u061c\\u200e\\u200f\\u2028-\\u202e\\u2066-\\u2069]")
-PACK_KEYS = {"name", "processes", "items", "mergeWithDefault", "color"}
+PACK_KEYS = {"name", "processes", "items", "mergeWithDefault", "color", "app"}
 ITEM_KEYS = {"label", "icon", "action", "value", "items", "ring", "color"}
 
 
@@ -86,6 +86,8 @@ def check(pack):
     procs = pack.get("processes")
     if not isinstance(procs, list) or not 0 < len(procs) <= 10 or not all(isinstance(p, str) and PROC.fullmatch(p) for p in procs):
         return "invalid target programs"
+    if "app" in pack and not (isinstance(pack["app"], str) and 0 < len(pack["app"]) <= 60 and not HIDDEN.search(pack["app"])):
+        return "invalid app name"
     if "color" in pack and not (isinstance(pack["color"], str) and COLOR.fullmatch(pack["color"])):
         return "invalid color"
     if not isinstance(pack.get("mergeWithDefault", False), bool):
