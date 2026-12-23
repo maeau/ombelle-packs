@@ -108,6 +108,50 @@
       }
     },
     {
+      "id": "designcraft",
+      "name": "DesignCraft",
+      "author": "Ombelle",
+      "description": "Tools, image fitting, text, objects, pages, panels and export.",
+      "descriptionFr": "Outils, ajustement des images, texte, objets, pages, panneaux et export.",
+      "processes": [
+        "designcraft"
+      ],
+      "app": "DesignCraft",
+      "file": "packs/designcraft.json",
+      "sha256": "3bdb402d71a21b5059bc2e57bc03e5d94cdceaa1722097f5def5f034151ff420",
+      "cells": 10,
+      "updated": "2026-12-23",
+      "official": true,
+      "color": "#7BB51C",
+      "icon": {
+        "color": "#7BB51C",
+        "letters": "Dc",
+        "ink": "#1A1A1A"
+      }
+    },
+    {
+      "id": "effectcraft",
+      "name": "EffectCraft",
+      "author": "Ombelle",
+      "description": "New layers, properties, keyframes, time, framing and render.",
+      "descriptionFr": "Nouveaux calques, propriétés, images clés, temps, cadrage et rendu.",
+      "processes": [
+        "effectcraft"
+      ],
+      "app": "EffectCraft",
+      "file": "packs/effectcraft.json",
+      "sha256": "dd70203865f7d32be8047a33ea864edcac2f84fd0cf7f4d61adc441be3cb5947",
+      "cells": 10,
+      "updated": "2026-12-23",
+      "official": true,
+      "color": "#E0368F",
+      "icon": {
+        "color": "#E0368F",
+        "letters": "Ec",
+        "ink": "#FFFFFF"
+      }
+    },
+    {
       "id": "figma",
       "name": "Figma",
       "author": "Ombelle",
@@ -147,6 +191,28 @@
       "icon": {
         "color": "#8A5DF1",
         "letters": "FV"
+      }
+    },
+    {
+      "id": "filmcraft",
+      "name": "FilmCraft",
+      "author": "Ombelle",
+      "description": "Tools, trimming, marks, clips, transitions and export.",
+      "descriptionFr": "Outils, raccords, repères, clips, transitions et export.",
+      "processes": [
+        "filmcraft"
+      ],
+      "app": "FilmCraft",
+      "file": "packs/filmcraft.json",
+      "sha256": "de9f48381d4c808cb5e2619bc7b278f1e6a7086e727f533d872ec11610ec9548",
+      "cells": 10,
+      "updated": "2026-12-23",
+      "official": true,
+      "color": "#8B5CF6",
+      "icon": {
+        "color": "#8B5CF6",
+        "letters": "Fc",
+        "ink": "#FFFFFF"
       }
     },
     {
@@ -283,6 +349,28 @@
       }
     },
     {
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "author": "Ombelle",
+      "description": "Tools, layers, selections, adjustments, filters, view and export.",
+      "descriptionFr": "Outils, calques, sélections, réglages, filtres, affichage et export.",
+      "processes": [
+        "photocraft"
+      ],
+      "app": "PhotoCraft",
+      "file": "packs/photocraft.json",
+      "sha256": "470c6705799e9562a0537be2c6b33dd3dd6ad54661c2f8b36a4db59dd4f22c7a",
+      "cells": 10,
+      "updated": "2026-12-23",
+      "official": true,
+      "color": "#2F7BF5",
+      "icon": {
+        "color": "#2F7BF5",
+        "letters": "Pc",
+        "ink": "#FFFFFF"
+      }
+    },
+    {
       "id": "photoshop",
       "name": "Photoshop",
       "author": "Ombelle",
@@ -387,6 +475,28 @@
       "icon": {
         "color": "#222C37",
         "path": "m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"
+      }
+    },
+    {
+      "id": "vectorcraft",
+      "name": "VectorCraft",
+      "author": "Ombelle",
+      "description": "Tools, objects, masks and paths, colors, view and export.",
+      "descriptionFr": "Outils, objets, masques et tracés, couleurs, affichage et export.",
+      "processes": [
+        "vectorcraft"
+      ],
+      "app": "VectorCraft",
+      "file": "packs/vectorcraft.json",
+      "sha256": "6291bc170fa4b4cc0b9a574c925f379d4e0b66c79bdf0c2fd7c522b27507df0e",
+      "cells": 10,
+      "updated": "2026-12-23",
+      "official": true,
+      "color": "#E8573F",
+      "icon": {
+        "color": "#E8573F",
+        "letters": "Vc",
+        "ink": "#FFFFFF"
       }
     },
     {

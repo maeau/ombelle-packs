@@ -1,0 +1,310 @@
+{
+  "name": "EffectCraft",
+  "app": "EffectCraft",
+  "processes": [
+    "effectcraft"
+  ],
+  "color": "#E0368F",
+  "items": [
+    {
+      "label": "Aperçu",
+      "icon": "E768",
+      "action": "keys",
+      "value": "Space"
+    },
+    {
+      "label": "Précomposer",
+      "icon": "E8B7",
+      "action": "keys",
+      "value": "Ctrl+Shift+C"
+    },
+    {
+      "label": "Dupliquer",
+      "icon": "E8C8",
+      "action": "keys",
+      "value": "Ctrl+D"
+    },
+    {
+      "label": "Nouveau",
+      "icon": "E710",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Nouvelle compo",
+          "icon": "E710",
+          "action": "keys",
+          "value": "Ctrl+N"
+        },
+        {
+          "label": "Solide",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "Ctrl+Y"
+        },
+        {
+          "label": "Calque d'effets",
+          "icon": "E793",
+          "action": "keys",
+          "value": "Ctrl+Alt+Y"
+        },
+        {
+          "label": "Objet nul",
+          "icon": "E739",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+Y"
+        },
+        {
+          "label": "Calque de texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+T"
+        },
+        {
+          "label": "Caméra",
+          "icon": "E722",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+C"
+        },
+        {
+          "label": "Lumière",
+          "icon": "E706",
+          "action": "keys",
+          "value": "Ctrl+Alt+Shift+L"
+        }
+      ]
+    },
+    {
+      "label": "Propriétés",
+      "icon": "E9E9",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Position",
+          "icon": "E7C2",
+          "action": "keys",
+          "value": "P"
+        },
+        {
+          "label": "Échelle",
+          "icon": "E740",
+          "action": "keys",
+          "value": "S"
+        },
+        {
+          "label": "Rotation",
+          "icon": "E7AD",
+          "action": "keys",
+          "value": "R"
+        },
+        {
+          "label": "Opacité",
+          "icon": "E793",
+          "action": "keys",
+          "value": "T"
+        },
+        {
+          "label": "Point d'ancrage",
+          "icon": "E718",
+          "action": "keys",
+          "value": "A"
+        },
+        {
+          "label": "Animées",
+          "icon": "E945",
+          "action": "keys",
+          "value": "U"
+        },
+        {
+          "label": "Effets",
+          "icon": "E771",
+          "action": "keys",
+          "value": "E"
+        }
+      ]
+    },
+    {
+      "label": "Images clés",
+      "icon": "E823",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Lissage",
+          "icon": "E9D9",
+          "action": "keys",
+          "value": "F9"
+        },
+        {
+          "label": "Lissage à l'arrivée",
+          "icon": "E76B",
+          "action": "keys",
+          "value": "Shift+F9"
+        },
+        {
+          "label": "Lissage au départ",
+          "icon": "E76C",
+          "action": "keys",
+          "value": "Ctrl+Shift+F9"
+        },
+        {
+          "label": "Maintien",
+          "icon": "E769",
+          "action": "keys",
+          "value": "Ctrl+Alt+H"
+        },
+        {
+          "label": "Éditeur de graphiques",
+          "icon": "E9D2",
+          "action": "keys",
+          "value": "Shift+F3"
+        },
+        {
+          "label": "Clé précédente",
+          "icon": "E892",
+          "action": "keys",
+          "value": "J"
+        },
+        {
+          "label": "Clé suivante",
+          "icon": "E893",
+          "action": "keys",
+          "value": "K"
+        }
+      ]
+    },
+    {
+      "label": "Outils",
+      "icon": "E90F",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Sélection",
+          "icon": "E8B0",
+          "action": "keys",
+          "value": "V"
+        },
+        {
+          "label": "Rotation",
+          "icon": "E7AD",
+          "action": "keys",
+          "value": "W"
+        },
+        {
+          "label": "Déplacer l'ancrage",
+          "icon": "E7C2",
+          "action": "keys",
+          "value": "Y"
+        },
+        {
+          "label": "Forme",
+          "icon": "E73F",
+          "action": "keys",
+          "value": "Q"
+        },
+        {
+          "label": "Plume",
+          "icon": "E70F",
+          "action": "keys",
+          "value": "G"
+        },
+        {
+          "label": "Texte",
+          "icon": "E8D2",
+          "action": "keys",
+          "value": "Ctrl+T"
+        },
+        {
+          "label": "Rotoscopie",
+          "icon": "E790",
+          "action": "keys",
+          "value": "Alt+W"
+        }
+      ]
+    },
+    {
+      "label": "Temps",
+      "icon": "E81C",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Scinder calque",
+          "icon": "E8C6",
+          "action": "keys",
+          "value": "Ctrl+Shift+D"
+        },
+        {
+          "label": "Début de zone",
+          "icon": "E892",
+          "action": "keys",
+          "value": "B"
+        },
+        {
+          "label": "Fin de zone",
+          "icon": "E893",
+          "action": "keys",
+          "value": "N"
+        },
+        {
+          "label": "Rogner la compo",
+          "icon": "E7A8",
+          "action": "keys",
+          "value": "Ctrl+Shift+X"
+        },
+        {
+          "label": "Remappage temporel",
+          "icon": "E823",
+          "action": "keys",
+          "value": "Ctrl+Alt+T"
+        },
+        {
+          "label": "Inverser le calque",
+          "icon": "E7A7",
+          "action": "keys",
+          "value": "Ctrl+Alt+R"
+        }
+      ]
+    },
+    {
+      "label": "Cadrage",
+      "icon": "E7A8",
+      "action": "folder",
+      "value": "",
+      "items": [
+        {
+          "label": "Ajuster à la compo",
+          "icon": "E740",
+          "action": "keys",
+          "value": "Ctrl+Alt+F"
+        },
+        {
+          "label": "Centrer",
+          "icon": "E8E3",
+          "action": "keys",
+          "value": "Ctrl+Home"
+        },
+        {
+          "label": "Centrer l'ancrage",
+          "icon": "E718",
+          "action": "keys",
+          "value": "Ctrl+Alt+Home"
+        },
+        {
+          "label": "Réglages de la compo",
+          "icon": "E713",
+          "action": "keys",
+          "value": "Ctrl+K"
+        }
+      ]
+    },
+    {
+      "label": "File de rendu",
+      "icon": "E8FD",
+      "action": "keys",
+      "value": "Ctrl+M"
+    }
+  ]
+}
