@@ -204,5 +204,12 @@
       "color": "#007ACC",
       "letters": "VS"
     }
+  },
+  "filmcraft-video-editor-maeau": {
+    "author": "maeau",
+    "authorId": 176896374,
+    "description": "Test",
+    "updated": "2026-12-23",
+    "community": true
   }
 }

@@ -129,6 +129,27 @@
       }
     },
     {
+      "id": "filmcraft-video-editor-maeau",
+      "name": "FilmCraft video editor",
+      "author": "maeau",
+      "authorId": 176896374,
+      "description": "Test",
+      "processes": [
+        "filmcraft"
+      ],
+      "app": "FilmCraft video editor",
+      "file": "packs/filmcraft-video-editor-maeau.json",
+      "sha256": "889f74be85141bd07c7e394351b09f588a90d7225c2e1257b30e921a3aa3324a",
+      "cells": 2,
+      "updated": "2026-12-23",
+      "official": false,
+      "color": "#8A5DF1",
+      "icon": {
+        "color": "#8A5DF1",
+        "letters": "FV"
+      }
+    },
+    {
       "id": "gimp",
       "name": "GIMP",
       "author": "Ombelle",

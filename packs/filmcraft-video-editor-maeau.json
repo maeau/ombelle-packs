@@ -1,0 +1,23 @@
+{
+  "name": "FilmCraft video editor",
+  "processes": [
+    "filmcraft"
+  ],
+  "items": [
+    {
+      "label": "Mouse",
+      "icon": "E765",
+      "action": "keys",
+      "value": "V"
+    },
+    {
+      "label": "Cut",
+      "icon": "E765",
+      "action": "keys",
+      "value": "C"
+    }
+  ],
+  "app": "FilmCraft video editor",
+  "mergeWithDefault": false,
+  "color": "#8A5DF1"
+}
