@@ -87,6 +87,27 @@
       }
     },
     {
+      "id": "capcut-moraleskelly",
+      "name": "CapCut",
+      "author": "moraleskelly",
+      "authorId": 60391888,
+      "description": "YEah",
+      "processes": [
+        "CapCut"
+      ],
+      "app": "CapCut",
+      "file": "packs/capcut-moraleskelly.json",
+      "sha256": "17133705f729520fd40ffdaac8a903e5aa230a99856a34d67e94ad5272ac512e",
+      "cells": 5,
+      "updated": "2026-12-23",
+      "official": false,
+      "color": "#5865F2",
+      "icon": {
+        "color": "#5865F2",
+        "letters": "C"
+      }
+    },
+    {
       "id": "davinci-resolve",
       "name": "DaVinci Resolve",
       "author": "Ombelle",
