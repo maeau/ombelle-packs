@@ -40,7 +40,7 @@ def keys_ok(value):
         return False
     for combo in combos:
         parts = [p.strip().lower() for p in combo.split("+") if p.strip()]
-        ctrl, alt = "ctrl" in parts or "control" in parts, "alt" in parts
+        ctrl, alt, shift = "ctrl" in parts or "control" in parts, "alt" in parts, "shift" in parts or "maj" in parts
         names = [p for p in parts if p not in ("ctrl", "control", "alt", "shift", "maj")]
         # One key only, by name, never by number: "70" would mean the Windows key.
         if len(names) != 1 or not KEY.fullmatch(names[0]):
@@ -50,7 +50,8 @@ def keys_ok(value):
             return False
         if (ctrl and key in ("esc", "escape")) or (alt and key == "f4"):
             return False
-        if len(combos) > 1 and (key in ("enter", "return", "linefeed") or (ctrl and key in ("m", "j"))):
+        # In a sequence: nothing that answers a dialog (Enter, Space), and no permanent deletion.
+        if len(combos) > 1 and (key in ("enter", "return", "linefeed", "space") or (shift and key == "delete") or (ctrl and key in ("m", "j"))):
             return False
     return True
 
