@@ -23,7 +23,7 @@ In Ombelle, open the pack's preview in the gallery and click **Report this pack*
 `color` in the pack file (like `#F5792A`) tints the app's wheel. Ombelle writes it on export: the color chosen by the author, or the one detected from the app's icon.
 
 ## Icons
-A pack can have an icon in `packs/meta.json` (`icon`): a color, plus either a 24×24 SVG path (only from [Simple Icons](https://simpleicons.org), CC0 license) or 1 to 3 initials. Without one, the pack gets a badge with its color and initials. Trademarks belong to their owners. If the app is installed on the PC, Ombelle shows its real icon.
+A pack can have an icon in `packs/meta.json` (`icon`): a color, plus either a 24×24 SVG path (only from [Simple Icons](https://simpleicons.org), CC0 license) or 1 to 3 initials. Without one, the pack gets a badge with its color and initials. Trademarks belong to their owners. The GIMP icon is Wilber, the GIMP mascot by Aryeom Han ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), in the one-color version from Simple Icons; this version stays under the same license. If the app is installed on the PC, Ombelle shows its real icon.
 
 ## Add a pack (maintainers)
 1. Put the file in `packs/<id>.json` (lowercase letters, digits and dashes).
