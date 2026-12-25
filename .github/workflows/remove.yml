@@ -1,0 +1,39 @@
+name: Remove a reported pack
+on:
+  workflow_dispatch:
+    inputs:
+      pack-id:
+        description: Pack ID, written in the report
+        required: true
+        type: string
+      block-author:
+        description: Also stop its author from publishing again
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: gallery
+  cancel-in-progress: false
+jobs:
+  remove:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Remove the pack
+        env:
+          PACK_ID: ${{ inputs.pack-id }}
+          BLOCK_AUTHOR: ${{ inputs.block-author }}
+        run: |
+          python -I tools/remove.py
+          python -I tools/make-index.py
+          git config user.name "ombelle-gallery[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A packs index.json blocked.json
+          git commit -m "Remove a reported pack"
+          git push
