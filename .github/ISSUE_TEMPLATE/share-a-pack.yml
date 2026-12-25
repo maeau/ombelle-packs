@@ -8,6 +8,7 @@ body:
       value: |
         In Ombelle, open your pack (App packs) and click **Export…**. Drop the `.json` file below, or paste its content.
         A pack can only contain shortcuts, short texts, built-in actions and subfolders: no programs, links, scripts, images or macros.
+        By sharing, you agree to the [content rules](https://github.com/maeau/ombelle-packs/blob/main/CONTENT-RULES.md).
   - type: input
     id: description
     attributes:

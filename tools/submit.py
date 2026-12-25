@@ -40,6 +40,8 @@ if not re.fullmatch(r"[A-Za-z0-9\-]{1,39}", user):
     done(False, "Invalid GitHub account.")
 
 user_id = os.environ.get("ISSUE_USER_ID", "")
+if user_id in map(str, json.loads((root / "blocked.json").read_text(encoding="utf-8"))):
+    done(False, "This account can no longer publish in the gallery, because it broke the content rules.")
 meta_path = root / "packs" / "meta.json"
 meta = json.loads(meta_path.read_text(encoding="utf-8"))
 today = datetime.date.today().isoformat()

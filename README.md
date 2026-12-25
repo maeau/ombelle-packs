@@ -14,6 +14,10 @@ In Ombelle, open the gallery and click the pencil on your pack. The form opens w
 - Only shortcuts, short texts, built-in actions and subfolders. **Packs that launch programs are never accepted.**
 - No images or file paths.
 - One pack per app and use, with a clear name and a short description.
+- Follow the [content rules](CONTENT-RULES.md): nothing hateful, sexual, illegal or misleading.
+
+## Report a pack
+In Ombelle, open the pack's preview in the gallery and click **Report this pack**. The [content rules](CONTENT-RULES.md) say what isn't allowed.
 
 ## Color
 `color` in the pack file (like `#F5792A`) tints the app's wheel. Ombelle writes it on export: the color chosen by the author, or the one detected from the app's icon.
@@ -26,3 +30,6 @@ A pack can have an icon in `packs/meta.json` (`icon`): a color, plus either a 24
 2. Add its author and description to `packs/meta.json`. `descriptionFr` is optional and shown when Ombelle is in French.
 3. Run `python tools/make-index.py`. It computes the SHA-256 of each pack (the app rejects a pack that doesn't match) and rejects packs that break the rules.
 4. Commit `index.json` with the pack.
+
+## Remove a reported pack (maintainers)
+Open **Actions**, **Remove a reported pack**, then **Run workflow**. Paste the pack ID written in the report, and tick the box to block its author too. `blocked.json` lists the blocked GitHub account numbers: delete a number to unblock it.
